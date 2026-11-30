@@ -18,7 +18,7 @@
     "title": "Payday Pilot by Joe",
     "description": "A read-only money tracker for people juggling bills and debt. It watches your due dates, credit cards, loans, Klarna and Affirm plans, and cash-advance...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -31,7 +31,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-11-16",
   "lastSeenAt": "2026-11-16"
 }

@@ -17,7 +17,7 @@
     "title": "Call Desk by Dr",
     "description": "Places personal outbound phone calls so you don’t have to — shops, bookings, utilities, appointments, chasing deliveries. Uses Grok Voice plus Twilio....",
     "resolves": false,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,8 +36,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-07",
-  "lastSeenAt": "2026-11-23",
-  "deadChecks": 1
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 2
 }

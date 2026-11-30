@@ -16,7 +16,7 @@
     "title": "After-Hours Receptionist by Johannes",
     "description": "Built for Grok Bot. Sorts after-hours inquiries in the bot's own inbox and drafts holding replies for you to review and send yourself.",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -29,7 +29,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-11-16",
   "lastSeenAt": "2026-11-23"
 }

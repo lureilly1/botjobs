@@ -15,9 +15,9 @@
   "description": null,
   "official": {
     "title": "JobGod by Devin",
-    "description": "A single job-hunt coach for any field: wizard setup, Sheets tracker, gated scout digests, resume tailor on approval, and apply packets — you always...",
+    "description": "JobGod runs your entire job hunt in one bot: daily scouting across a dream-company watchlist and job boards with verified pay, location, and fit gates,...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -34,7 +34,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-05",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

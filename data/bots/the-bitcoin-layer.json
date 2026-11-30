@@ -16,8 +16,8 @@
   "official": {
     "title": "The Bitcoin Layer by Thomas",
     "description": "TBL Liquidity analyst bot. Watches The Bitcoin Layer Pulse for confirmed green/red liquidity dots, sends rare alerts, and delivers a plain-English...",
-    "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,9 +36,10 @@
       "url": "https://grokbot.dev/marketplace/the-bitcoin-layer/"
     }
   ],
-  "evidenceLevel": "link-verified",
-  "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-07",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
 }

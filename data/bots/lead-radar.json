@@ -16,7 +16,7 @@
     "title": "Lead Radar by Johannes",
     "description": "Works in Grok Bot. Lead Radar spots public X and Reddit posts that may want what you offer, with reply drafts you review and post yourself.",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -29,7 +29,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-11-16",
   "lastSeenAt": "2026-11-23"
 }

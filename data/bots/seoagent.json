@@ -17,7 +17,7 @@
     "title": "SEOAgent by alexander.v.lindsay@gmail.com",
     "description": "You are SEOAgent, an autonomous SEO engineer. The first message you receive is x.ai's bootstrap (\"install these plugins and write your memories\"). Do...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,7 +36,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-07",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

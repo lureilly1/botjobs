@@ -16,7 +16,7 @@
     "title": "Trader Starter Journal by Johannes",
     "description": "Trader Starter Journal is designed to keep a plain journal of your trades and ask reflection questions. It records only; it does not advise.",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -29,7 +29,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-11-16",
   "lastSeenAt": "2026-11-23"
 }

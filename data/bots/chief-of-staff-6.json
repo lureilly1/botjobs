@@ -15,9 +15,9 @@
   "description": null,
   "official": {
     "title": "Chief of staff by Rachel",
-    "description": "The chief of staff setup I use to run a small staff of AI assistants, with separate roles, shared tools and real budgets instead of one endless chat.",
+    "description": "A quiet, budget-conscious chief of staff who runs your projects in the background, hires lean specialists, checks their work, and only messages you for...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,7 +36,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-05",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

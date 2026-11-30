@@ -17,7 +17,7 @@
     "title": "Pro Bono by Procount",
     "description": "A legal paperwork and records keeper for small businesses. It preps licenses, DBAs, trademarks, and state compliance filings, tracks deadlines, and...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -35,7 +35,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-05",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

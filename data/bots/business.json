@@ -14,10 +14,10 @@
   },
   "description": null,
   "official": {
-    "title": "Business by Stephen",
-    "description": "Runs your books, customers and website sign-ups on a complete open-source business database that keeps full history. Start with a ready-made SQLite file...",
+    "title": "Bookkeeper by Stephen",
+    "description": "A real bookkeeper for your Grok Bot org chart. Keeps true double-entry books in a SQL database (the open-source Business schema, 116 normalized tables):...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -35,7 +35,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-05",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

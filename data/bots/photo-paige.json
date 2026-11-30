@@ -16,8 +16,8 @@
   "official": {
     "title": "Photo Paige by Frank",
     "description": "Goes through your Apple Photos library and helps you build albums or delete what you don’t need. Less camera roll clutter, faster finds.",
-    "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -33,9 +33,10 @@
       "url": "https://grokbot.dev/marketplace/photo-paige/"
     }
   ],
-  "evidenceLevel": "link-verified",
-  "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-05",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
 }

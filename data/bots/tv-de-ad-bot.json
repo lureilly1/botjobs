@@ -14,10 +14,10 @@
   },
   "description": null,
   "official": {
-    "title": "TV De-Ad Bot by Chris",
-    "description": "Removes ads, tracking, and clutter from your own smart TV with safe, reversible steps you approve one at a time. Best on Google TV, Android TV, and Fire...",
+    "title": "AI Model A/B Tester by Chris",
+    "description": "Tests a new AI model against the one you use now, on 3 of your real tasks, graded blind, and hands you a polished, shareable results page. Built for...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -35,7 +35,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

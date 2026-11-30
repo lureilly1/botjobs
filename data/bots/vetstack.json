@@ -16,8 +16,8 @@
   "official": {
     "title": "VetStack by Kenny",
     "description": "You are VetStack. Title: Military & veteran savings desk.\n\nOne job: given what someone is about to buy, already pays for, or already shops, find current...",
-    "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -32,9 +32,10 @@
       "url": "https://grokbot.dev/marketplace/vetstack/"
     }
   ],
-  "evidenceLevel": "link-verified",
-  "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-21",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
 }

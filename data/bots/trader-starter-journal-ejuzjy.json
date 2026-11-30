@@ -1,0 +1,37 @@
+{
+  "slug": "trader-starter-journal-ejuzjy",
+  "name": "Trader Starter Journal",
+  "grokShareUrl": "https://x.ai/bot/ejuZJyaCZVLYViZe4Uvsx",
+  "botId": "ejuZJyaCZVLYViZe4Uvsx",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/trader-starter-journal"
+  },
+  "description": null,
+  "official": {
+    "title": "Trader Starter Journal by Johannes",
+    "description": "Keeps a plain journal of your own trades and asks weekly reflection questions. It records only; it does not advise.",
+    "resolves": true,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/trader-starter-journal"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30"
+}

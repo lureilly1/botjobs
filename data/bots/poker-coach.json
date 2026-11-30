@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/vLUJRDBtaFfjWKcNbQv2f",
   "botId": "vLUJRDBtaFfjWKcNbQv2f",
   "creator": {
-    "handle": null,
-    "name": "CaitSith21",
-    "url": null
+    "name": "CaitSith21"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

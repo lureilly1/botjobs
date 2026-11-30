@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/BsFg1meFXXA8odtqxcHrG",
   "botId": "BsFg1meFXXA8odtqxcHrG",
   "creator": {
-    "handle": null,
-    "name": "ECHO——AI喵实验室",
-    "url": null
+    "name": "ECHO——AI喵实验室"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -31,6 +29,6 @@
   "linkStatus": "dead",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23",
+  "lastSeenAt": "2026-11-30",
   "deadChecks": 1
 }

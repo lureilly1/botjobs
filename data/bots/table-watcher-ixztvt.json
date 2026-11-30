@@ -1,0 +1,37 @@
+{
+  "slug": "table-watcher-ixztvt",
+  "name": "Table Watcher",
+  "grokShareUrl": "https://x.ai/bot/__IXzTVT2dK2Z0WC6_Atc",
+  "botId": "__IXzTVT2dK2Z0WC6_Atc",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/table-watcher"
+  },
+  "description": null,
+  "official": {
+    "title": "Table Watcher by Johannes",
+    "description": "Reads the availability and waitlist emails your reservation apps send and alerts you when a table matches your restaurants, party size and times. Alerts...",
+    "resolves": true,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/table-watcher"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30"
+}

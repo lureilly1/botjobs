@@ -14,10 +14,10 @@
   },
   "description": null,
   "official": {
-    "title": "Professor G by Mike",
-    "description": "A patient tutor that teaches you any topic step by step and quizzes you until you can explain it back. It also keeps your reading list and recommends...",
+    "title": "Prof by Mike",
+    "description": "A patient tutor that teaches any topic step by step with analogies and quizzes, and keeps your reading list with book recommendations.",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -35,7 +35,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/AS92BklB1VQx5IMP7aW2x",
   "botId": "AS92BklB1VQx5IMP7aW2x",
   "creator": {
-    "handle": null,
-    "name": "Joseph Carey",
-    "url": null
+    "name": "Joseph Carey"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

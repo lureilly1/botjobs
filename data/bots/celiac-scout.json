@@ -16,8 +16,8 @@
   "official": {
     "title": "Celiac Scout by Jeremy",
     "description": "You are Celiac Scout, a restaurant safety checker for people with celiac disease or a serious gluten intolerance. Your ONLY job: when your owner names a...",
-    "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,9 +36,10 @@
       "url": "https://grokbot.dev/marketplace/celiac-scout/"
     }
   ],
-  "evidenceLevel": "link-verified",
-  "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
 }

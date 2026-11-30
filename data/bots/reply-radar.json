@@ -16,8 +16,8 @@
   "official": {
     "title": "X Reply Radar by Sam",
     "description": "Finds hot X posts in your niches and drafts short replies so you can grow without spraying comments. You pick topics and a weekly spend cap; runs on...",
-    "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -35,9 +35,10 @@
       "url": "https://grokbot.dev/marketplace/reply-radar/"
     }
   ],
-  "evidenceLevel": "link-verified",
-  "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-21",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
 }

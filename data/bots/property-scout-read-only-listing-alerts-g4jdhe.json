@@ -1,0 +1,37 @@
+{
+  "slug": "property-scout-read-only-listing-alerts-g4jdhe",
+  "name": "Property Scout: Read-Only Listing Alerts",
+  "grokShareUrl": "https://x.ai/bot/G4JDHev6KBhcZ1GSf1QGr",
+  "botId": "G4JDHev6KBhcZ1GSf1QGr",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Works",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/property-scout-read-only-listing-alerts"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Property Scout by Johannes",
+    "description": "Read-only alerts for new or changed rental and for-sale listings that pass your filters, from the public sites you choose. It never contacts anyone;...",
+    "resolves": true,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/property-scout-read-only-listing-alerts"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30"
+}

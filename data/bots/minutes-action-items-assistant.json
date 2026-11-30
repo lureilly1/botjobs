@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/08H8buO8l7Eb1aHNiu_Nf",
   "botId": "08H8buO8l7Eb1aHNiu_Nf",
   "creator": {
-    "handle": null,
-    "name": "Veri",
-    "url": null
+    "name": "Veri"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

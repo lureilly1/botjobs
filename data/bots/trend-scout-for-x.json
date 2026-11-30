@@ -14,10 +14,10 @@
   },
   "description": null,
   "official": {
-    "title": "Trend Scout for X by Ashley",
-    "description": "Stop guessing what to post on X. Get up to 2 fresh trending stories that fit you best right now, each with an angle only you could write, keywords that...",
+    "title": "Trend Scout by Ashley",
+    "description": "Finds fresh X trending stories you'd have a real take on, with an angle and plain search keywords for each pick. Ask it to write a post or reply in your...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,7 +36,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

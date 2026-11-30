@@ -1,0 +1,37 @@
+{
+  "slug": "sales-follow-up-drafter-1qgvma",
+  "name": "Sales Follow-up Drafter",
+  "grokShareUrl": "https://x.ai/bot/1qgvmagehc7WA-XPxmhX9",
+  "botId": "1qgvmagehc7WA-XPxmhX9",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/sales-follow-up-drafter"
+  },
+  "description": null,
+  "official": {
+    "title": "BW - Sales Follow-up Drafter by Johannes",
+    "description": "Turns call or meeting notes you paste into next steps and a follow-up email draft for you to review and send. Drafts only.",
+    "resolves": true,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/sales-follow-up-drafter"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30"
+}

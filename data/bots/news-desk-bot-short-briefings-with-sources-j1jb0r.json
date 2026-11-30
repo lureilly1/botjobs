@@ -1,0 +1,37 @@
+{
+  "slug": "news-desk-bot-short-briefings-with-sources-j1jb0r",
+  "name": "News Desk Bot: short briefings with sources",
+  "grokShareUrl": "https://x.ai/bot/j1Jb0RjRiGMOyZnfOYmCf",
+  "botId": "j1Jb0RjRiGMOyZnfOYmCf",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Works",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/news-desk-bot-short-briefings-with-sources"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · News Desk by Johannes",
+    "description": "Short, sourced briefings on topics you choose, using web search only. Research only, not advice.",
+    "resolves": true,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/news-desk-bot-short-briefings-with-sources"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30"
+}

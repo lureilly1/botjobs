@@ -17,7 +17,7 @@
     "title": "Prototype Designer by Vijay",
     "description": "Right-fidelity prototypes and a prototype.md for Cursor/Codex builds. Grounded in NN/g learning goals, GOV.UK Prototype Kit practice, and DDaT...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,7 +36,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-07",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

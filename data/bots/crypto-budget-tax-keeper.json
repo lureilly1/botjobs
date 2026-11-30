@@ -14,10 +14,10 @@
   },
   "description": null,
   "official": {
-    "title": "Crypto Budget & Tax Keeper 2.0 by James",
-    "description": "A friendly money coach for total beginners: it walks you step by step through building a budget, net worth, and crypto tax records (cost basis, gains...",
+    "title": "Crypto Budget & Tax Keeper 2.0 by James by James",
+    "description": "A read-only, beginner-friendly money keeper for crypto holders and creators. It tracks your budget, subscriptions, net worth and crypto taxes, and gets...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,7 +36,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-05",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

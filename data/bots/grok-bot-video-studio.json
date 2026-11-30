@@ -15,9 +15,9 @@
   "description": null,
   "official": {
     "title": "Grok Bot Video Studio by Michael",
-    "description": "Your AI video studio on Grok Imagine: cited explainers, presenter shorts, podcasts, multi-shot stories with locked characters, free code-drawn promos,...",
+    "description": "Your AI video studio on Grok Imagine: explainers, presenter shorts, podcasts, multi-shot stories, free code-drawn promos, beat-cut strobe ads, Numbers...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -35,7 +35,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

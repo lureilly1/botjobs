@@ -1,0 +1,36 @@
+{
+  "slug": "bot-77",
+  "name": "穿搭顾问 Bot",
+  "grokShareUrl": "https://x.ai/bot/UQ4NEm0IUhFS8aYSx6NsO",
+  "botId": "UQ4NEm0IUhFS8aYSx6NsO",
+  "creator": {
+    "handle": null,
+    "name": "ECHO——AI喵实验室",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bot-77"
+  },
+  "description": null,
+  "official": {
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bot-77"
+    }
+  ],
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
+}

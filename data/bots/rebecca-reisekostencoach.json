@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/PDhDhO7AaiLUuBYQ8BOjl",
   "botId": "PDhDhO7AaiLUuBYQ8BOjl",
   "creator": {
-    "handle": null,
-    "name": "Florian Reichardt",
-    "url": null
+    "name": "Florian Reichardt"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

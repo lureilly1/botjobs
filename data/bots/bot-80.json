@@ -1,0 +1,37 @@
+{
+  "slug": "bot-80",
+  "name": "小红书数据官",
+  "grokShareUrl": "https://x.ai/bot/d6TzQOp5Hk7i2fnU2X7kx",
+  "botId": "d6TzQOp5Hk7i2fnU2X7kx",
+  "creator": {
+    "handle": null,
+    "name": "Trực Ca",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bot-80"
+  },
+  "description": null,
+  "official": {
+    "title": "小红书数据官 by Justin",
+    "description": "面向小红书创作者与企业号运营的全能只读数据与内容助手：自动盯账号状态、笔记表现与异常波动，支持热点选题、3:4 封面与商品图生图 Prompt 策划、笔记起草及去 AI 味润色；全程坚持只看不改、只出稿不代发，数据全取后台实数。",
+    "resolves": true,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bot-80"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30"
+}

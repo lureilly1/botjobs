@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/NJ0C3IhXgiRPCLp0iIRWT",
   "botId": "NJ0C3IhXgiRPCLp0iIRWT",
   "creator": {
-    "handle": null,
-    "name": "Uniflow",
-    "url": null
+    "name": "Uniflow"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

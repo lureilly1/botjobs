@@ -16,7 +16,7 @@
     "title": "TradingView 盯盤員 by mi",
     "description": "幫你在 TradingView 上盯指定的美股走勢，整理成附來源連結與數據時間的研究筆記。只做研究，不連券商或交易所帳戶，不下單、不轉帳。",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -29,7 +29,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-11-16",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

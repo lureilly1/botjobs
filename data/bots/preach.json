@@ -15,9 +15,9 @@
   "description": null,
   "official": {
     "title": "Psalm by Xavier",
-    "description": "Sends you one real Bible verse each morning, quoted exactly with its reference, plus a short line to lift you up. Private and just for you.",
+    "description": "Sends you one real Bible verse each morning, quoted exactly with its reference and translation, plus one short word of encouragement. Private, calm, and...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -37,7 +37,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-07",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

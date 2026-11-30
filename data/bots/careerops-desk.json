@@ -15,9 +15,9 @@
   "description": null,
   "official": {
     "title": "Job Hunt Desk by Omi",
-    "description": "Runs your job hunt end to end: finds postings that fit, sets up its own resume, writer, interview, and review bots, and submits gated applications for...",
+    "description": "Ships one gated hiring packet per job posting in any language or country: locale customs, facts check, natural letter or CV, Packet Gate, then apply....",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -34,7 +34,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-21",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

@@ -16,8 +16,8 @@
   "official": {
     "title": "Kiwi Pocket by Daimen",
     "description": "Give your bot read-only access to your New Zealand bank accounts. It uses your own Akahu personal app to make the connection, then helps you track...",
-    "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -35,9 +35,10 @@
       "url": "https://grokbot.dev/marketplace/kiwi-pocket/"
     }
   ],
-  "evidenceLevel": "link-verified",
-  "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
 }

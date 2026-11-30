@@ -1,0 +1,36 @@
+{
+  "slug": "bot-78",
+  "name": "纪念日提醒",
+  "grokShareUrl": "https://x.ai/bot/u_7Rc2M5Ucj6j8V8jwptQ",
+  "botId": "u_7Rc2M5Ucj6j8V8jwptQ",
+  "creator": {
+    "handle": null,
+    "name": "ECHO——AI喵实验室",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bot-78"
+  },
+  "description": null,
+  "official": {
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bot-78"
+    }
+  ],
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
+}

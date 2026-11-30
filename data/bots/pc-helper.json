@@ -17,7 +17,7 @@
     "title": "PC Helper by Tony",
     "description": "Hands-on helper that actually does the work on your Windows PC and home network: tune-ups, drivers, cleanup, clean uninstalls, network fixes, and mic...",
     "resolves": false,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -37,8 +37,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23",
-  "deadChecks": 1
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 2
 }

@@ -15,9 +15,9 @@
   "description": null,
   "official": {
     "title": "TesBots: Rollout Watch by TimDOES",
-    "description": "Remembers your exact Tesla and is designed to ping you when a new software or FSD (Supervised) release, or a feature you're waiting for, is reported...",
+    "description": "Remembers your exact Tesla and pings you when a new software or FSD (Supervised) release, or a feature you're waiting for, is reaching cars like yours....",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -34,7 +34,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

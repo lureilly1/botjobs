@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/7pUs0lN7Ajl-C2KirGfTx",
   "botId": "7pUs0lN7Ajl-C2KirGfTx",
   "creator": {
-    "handle": null,
-    "name": "han lingiao",
-    "url": null
+    "name": "han lingiao"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

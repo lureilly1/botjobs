@@ -1,0 +1,36 @@
+{
+  "slug": "bot-79",
+  "name": "说明书管家 Bot",
+  "grokShareUrl": "https://x.ai/bot/Tf6dT8GMUxCqAIJSqlU2g",
+  "botId": "Tf6dT8GMUxCqAIJSqlU2g",
+  "creator": {
+    "handle": null,
+    "name": "ECHO——AI喵实验室",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bot-79"
+  },
+  "description": null,
+  "official": {
+    "resolves": false,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bot-79"
+    }
+  ],
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 1
+}

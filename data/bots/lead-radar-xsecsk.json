@@ -1,0 +1,37 @@
+{
+  "slug": "lead-radar-xsecsk",
+  "name": "Lead Radar",
+  "grokShareUrl": "https://x.ai/bot/XSe-csKeR_hLJElZoXwyp",
+  "botId": "XSe-csKeR_hLJElZoXwyp",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/lead-radar"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Lead Radar by Johannes",
+    "description": "Spots public X and Reddit posts from people who may want what you offer, with reply drafts you review and post yourself. Works in Claude or Grok.",
+    "resolves": true,
+    "fetchedAt": "2026-11-30"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/lead-radar"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-11-30",
+  "firstSeenAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30"
+}

@@ -17,7 +17,7 @@
     "title": "The Bouncer by Dev",
     "description": "A read-only follower checkup for your X account. It flags suspected bots and dead follows, shows who left and who your real fans are, and leaves every...",
     "resolves": false,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -36,8 +36,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-10-19",
-  "lastSeenAt": "2026-11-23",
-  "deadChecks": 1
+  "lastSeenAt": "2026-11-30",
+  "deadChecks": 2
 }

@@ -18,7 +18,7 @@
     "title": "Agent Manage Bot by haiyuan",
     "description": "Chief of staff for a dual-layer agent harness (bots plus Mac CLI coding and research agents): routing, tmux-isolated Mac runs with heartbeats and a...",
     "resolves": true,
-    "fetchedAt": "2026-11-16"
+    "fetchedAt": "2026-11-30"
   },
   "categories": [],
   "integrations": [],
@@ -42,7 +42,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-16",
+  "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-09-21",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }

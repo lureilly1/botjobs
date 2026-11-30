@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/6S4MzifV6Ky82POUVLczb",
   "botId": "6S4MzifV6Ky82POUVLczb",
   "creator": {
-    "handle": null,
-    "name": "Justin Wanajrat",
-    "url": null
+    "name": "Justin Wanajrat"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-23",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-23"
+  "lastSeenAt": "2026-11-30"
 }
