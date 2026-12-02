@@ -13,16 +13,22 @@ pnpm dev                      # http://localhost:4321
 pnpm validate                 # record rules (src/lib/records.js) — the publication gate
 pnpm check                    # astro check (types)
 pnpm build && pnpm check:seo  # SEO invariants against the built server: sitemap, noindex, canonicals, breadcrumbs, redirects
+pnpm check:consistency        # summary vs creator quote per listing; --llm for a Claude second opinion
 ```
 
-CI (`.github/workflows/validate.yml`) runs those four on every PR and push. **A push to
-`main` deploys production** (Fly), and only CI deploys. Run all four before pushing.
+CI (`.github/workflows/validate.yml`) runs those five on every PR and push (consistency
+blocks PRs only; accepted cases are in `data/consistency-baseline.json`). **A push to
+`main` deploys production** (Fly), and only CI deploys. Run all five before pushing.
 
 `refresh.yml` runs every Monday and commits `chore: weekly refresh` straight to `main`
 (ingest from grokbot.dev and bot.store, then re-verify against x.ai). Expect `main` to have
 moved; rebase or merge rather than force-push.
 
-Scripts that call Claude (`pnpm describe`, `scripts/map-jobs.mjs`) need `ANTHROPIC_API_KEY`
+Job pages' `datePublished` comes from `publishedAt` on the job record, filled from git
+history by `pnpm dates:jobs --write` (the weekly refresh does it for new jobs). Never
+derive a page date from the build clock.
+
+Scripts that call Claude (`pnpm describe`, `scripts/map-jobs.mjs`, `check:consistency --llm`) need `ANTHROPIC_API_KEY`
 in `.env`. Their output is a diff for a person to review, never a direct publish.
 
 ## Rules the code already enforces — read before changing them

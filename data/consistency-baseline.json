@@ -1,0 +1,54 @@
+{
+  "accepted": [
+    {
+      "botId": "chief-of-staff-avid",
+      "fingerprint": "317b6d3e4838",
+      "note": "NOT FIXED, awaiting a decision. The share link (x.ai/bot/d8OshqLZvtcKDcNluPuyo) served 'Chief of Staff by Avid' until the 2026-09-28 check and has served 'DOGE (Department of Grok Efficiency) by Avid', a bot-auditing bot, since the 2026-10-12 refresh. bot.store and grokbot.dev still list the chief-of-staff version. The 'Add to Grok' button on /jobs/ai-chief-of-staff installs DOGE. DOGE already has its own record (doge-department-of-grok-efficiency)."
+    },
+    {
+      "botId": "grok-bot-coach",
+      "fingerprint": "9d28d75ec1dc",
+      "note": "Share link now serves a different bot: the official x.ai title changed on the 2026-11-09 refresh from the one the summary was written against. Accepted to start CI green, not because it is fine; needs a decision (drop from jobs, or re-describe)."
+    },
+    {
+      "botId": "kody",
+      "fingerprint": "8ab31ecdb639",
+      "note": "Official title moved from 'Kody by Kent' to 'Kody Bot by Kent' on the 2026-10-26 refresh and the creator text now describes a Kody CLI/git bot, not the chief-of-staff role the summary describes. Not on a job. Accepted to start CI green; needs re-describing."
+    },
+    {
+      "botId": "send-chad-money",
+      "fingerprint": "093260a69e3f",
+      "note": "False positive. Faithful paraphrase with no shared noun: 'hand over cash' for 'send you money'."
+    },
+    {
+      "botId": "travel-guru",
+      "fingerprint": "9861a2c9ebc8",
+      "note": "On /jobs/travel-planning. Share link now serves a different bot: the official x.ai title changed on the 2026-09-28 refresh from the one the summary was written against. Accepted to start CI green, not because it is fine; needs a decision (drop from jobs, or re-describe). Was 'Travel Guru by DJ', now 'Edna by DJ', a wardrobe bot."
+    },
+    {
+      "botId": "fantasy-football",
+      "fingerprint": "ae35416c7ba4",
+      "note": "Share link now serves a different bot: the official x.ai title changed on the 2026-10-26 refresh from the one the summary was written against. Accepted to start CI green, not because it is fine; needs a decision (drop from jobs, or re-describe)."
+    },
+    {
+      "botId": "sumosign",
+      "fingerprint": "bdf047f4d8d2",
+      "note": "Share link now serves a different bot: the official x.ai title changed on the 2026-10-26 refresh from the one the summary was written against. Accepted to start CI green, not because it is fine; needs a decision (drop from jobs, or re-describe)."
+    },
+    {
+      "botId": "chief-growth-coach",
+      "fingerprint": "e99696f5c253",
+      "note": "Share link now serves a different bot: the official x.ai title changed on the 2026-11-23 refresh from the one the summary was written against. Accepted to start CI green, not because it is fine; needs a decision (drop from jobs, or re-describe)."
+    },
+    {
+      "botId": "chief-router",
+      "fingerprint": "49dd5126efc6",
+      "note": "Share link now serves a different bot: the official x.ai title changed on the 2026-09-14 refresh from the one the summary was written against. Accepted to start CI green, not because it is fine; needs a decision (drop from jobs, or re-describe)."
+    },
+    {
+      "botId": "peekaboo-mac",
+      "fingerprint": "d99fa2a215e5",
+      "note": "False positive. The record name 'Peekaboo Mac' has never matched the official title 'GTM Outbound by Brandon', but both texts describe the same outbound sales bot (email, LinkedIn, reply handling)."
+    }
+  ]
+}
