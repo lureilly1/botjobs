@@ -413,6 +413,11 @@ export function validateJob(job, filenameSlug) {
 
   if (typeof job.introCurated !== 'boolean') e.push('introCurated: required boolean');
   if (typeof job.publish !== 'boolean') e.push('publish: required boolean');
+  // Optional: the date the job page first went live, filled from git history
+  // by scripts/backfill-job-dates.mjs. Emitted as datePublished, so it must be
+  // a real date and never a placeholder — a job without one omits the property.
+  if (job.publishedAt !== undefined && !DATE_RE.test(job.publishedAt ?? ''))
+    e.push('publishedAt: must be YYYY-MM-DD if present');
 
   if (!isArray(job.bots)) e.push('bots: required array');
   else {

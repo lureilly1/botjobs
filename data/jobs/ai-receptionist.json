@@ -155,5 +155,6 @@
       "fitReason": "Sorts written enquiries that arrive overnight and drafts holding replies for you to send. Useful for an email-first business; it does not answer the phone and sends nothing on its own."
     }
   ],
-  "publish": true
+  "publish": true,
+  "publishedAt": "2026-12-02"
 }

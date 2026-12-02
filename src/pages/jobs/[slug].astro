@@ -5,8 +5,8 @@ import ToolsSection from '@/components/ToolsSection.astro';
 import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button';
 import { FRAMEWORK, urls, REPO } from '@/config';
-import { getJob, getJobs, botsForJob, categoryLabel, toolsFor } from '@/lib/data';
-import { midSentence } from '@/lib/utils';
+import { getJob, getJobs, botsForJob, categoryLabel, toolsFor, jobDates } from '@/lib/data';
+import { midSentence, formatDate } from '@/lib/utils';
 import JsonLd from '@/components/JsonLd.astro';
 import PostJobDialog from '@/components/PostJobDialog.astro';
 import SubmittedNotice from '@/components/SubmittedNotice.astro';
@@ -34,6 +34,10 @@ const siblings = allJobs
   .slice(0, Math.max(0, 6 - job.relatedJobs.length));
 
 const isOpen = job.status === 'open';
+// The same date the WebPage markup declares as dateModified, so the visible
+// line and the structured data cannot disagree. Absent on a job with no
+// checked bots, in which case the line is not rendered at all.
+const { modified } = jobDates(job);
 const label = categoryLabel(job.category);
 
 /*
@@ -118,6 +122,14 @@ const description = isOpen
     <h1 class="mt-3 text-[2rem] leading-[1.05] sm:text-[2.6rem]">
       {isOpen ? job.title : hasTools ? <>Best <span class="marker">{heading}</span> tools and bots</> : <>Best <span class="marker">{heading}</span> bots</>}
     </h1>
+
+    {
+      modified && (
+        <p class="text-muted-foreground mt-3 text-sm">
+          Updated <time datetime={modified}>{formatDate(modified)}</time>
+        </p>
+      )
+    }
 
     <p class="text-muted-foreground mt-3 font-mono text-sm">{job.searchIntent}</p>
 

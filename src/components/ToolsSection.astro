@@ -1,6 +1,7 @@
 ---
 import type { Tool, ToolMapping } from '@/lib/data';
 import { latestCheck } from '@/lib/data';
+import { formatDate as date } from '@/lib/utils';
 
 /*
  * DEDICATED TOOLS — the products built for a job, beside the Grok Bots.
@@ -35,8 +36,6 @@ const MODEL: Record<Tool['pricing']['model'], string> = {
 
 const trial = (t: Tool) => (t.pricing.freeTrial === true ? 'Yes' : t.pricing.freeTrial === false ? 'No' : '—');
 const rel = (t: Tool) => (t.affiliate ? 'nofollow sponsored noopener' : 'nofollow noopener');
-const date = (iso: string) =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 
 {
