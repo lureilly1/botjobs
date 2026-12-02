@@ -275,6 +275,13 @@ export function validateJob(job, filenameSlug) {
     else if (normalise(job.taskTitle) === normalise(job.title ?? ''))
       e.push('taskTitle: same as title — drop it rather than repeat the heading');
   }
+  // Optional, and the same rule: it replaces the title in the title tag and
+  // H1, so one equal to the title changes nothing and should not be stored.
+  if (job.searchTerm !== undefined) {
+    if (!isNonEmptyString(job.searchTerm)) e.push('searchTerm: must be a non-empty string if present');
+    else if (normalise(job.searchTerm) === normalise(job.title ?? ''))
+      e.push('searchTerm: same as title — drop it');
+  }
   if (!(job.category in CATEGORIES)) e.push(`category: must be one of ${Object.keys(CATEGORIES).join(', ')}`);
   if (!isNonEmptyString(job.searchIntent)) e.push('searchIntent: required');
 
