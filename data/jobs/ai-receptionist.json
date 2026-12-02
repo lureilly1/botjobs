@@ -1,0 +1,38 @@
+{
+  "slug": "ai-receptionist",
+  "title": "AI Receptionist",
+  "category": "business-operations",
+  "searchIntent": "ai receptionist to answer calls and book appointments",
+  "intro": "An AI receptionist answers the phone when nobody else can: it greets the caller, works out what they want, takes the details, and either books them in, passes on a message or puts the call through to a person. The good ones are judged on the handover rather than the greeting. A caller with a routine question should leave with an answer or an appointment; a caller with something urgent should reach a human quickly, and should never be left talking to a system that cannot help them.\n\nThe products below differ most in three places. First, what they connect to: a receptionist that cannot see your calendar, booking system or practice software can only take messages. Second, how they charge: per minute, per call or a flat monthly plan, which matters a great deal once call volume is known. Third, what happens out of hours, which is where most of the value is and where a wrong answer costs the most. Before choosing, ring a few of them as a customer would; it is the fastest way to hear the difference.\n\nGrok Bot templates for this job exist too, further down. They suit someone willing to wire up a phone number and calendar themselves, and they are much less finished than the products.",
+  "introCurated": false,
+  "relatedJobs": [
+    "customer-support",
+    "inbox-management",
+    "lead-generation"
+  ],
+  "integrations": [
+    "google calendar"
+  ],
+  "tools": [],
+  "bots": [
+    {
+      "botSlug": "phone-receptionist",
+      "rank": 1,
+      "fitScore": 84,
+      "fitReason": "The only template here that actually answers a phone: it picks up calls and books meetings into Google Calendar. The phone number comes from a separate paid plan you set up yourself, so budget for that and for the setup time."
+    },
+    {
+      "botSlug": "after-hours-receptionist",
+      "rank": 2,
+      "fitScore": 70,
+      "fitReason": "Aimed squarely at the closed-hours gap: captures leads, books callbacks and escalates genuine emergencies. The listing does not say it answers calls, so treat it as a front desk for messages and check the channel before relying on it."
+    },
+    {
+      "botSlug": "after-hours-receptionist-2",
+      "rank": 3,
+      "fitScore": 55,
+      "fitReason": "Sorts written enquiries that arrive overnight and drafts holding replies for you to send. Useful for an email-first business; it does not answer the phone and sends nothing on its own."
+    }
+  ],
+  "publish": true
+}

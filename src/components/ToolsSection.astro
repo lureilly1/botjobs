@@ -1,0 +1,131 @@
+---
+import type { Tool, ToolMapping } from '@/lib/data';
+import { latestCheck } from '@/lib/data';
+
+/*
+ * DEDICATED TOOLS — the products built for a job, beside the Grok Bots.
+ *
+ * Everything here is taken from the vendor's own website and says so: each
+ * fact links to the page it came from, and the section states plainly that we
+ * read the sites rather than used the products. That is the same line the bot
+ * listings hold ("references checked", never "tested"), applied to products.
+ *
+ * Links out are nofollow, and sponsored as well wherever a link is an
+ * affiliate one. Affiliation never touches the order: rank is the job's
+ * mapping, and the validator keeps it that way.
+ */
+
+interface Props {
+  tools: Array<Tool & { mapping: ToolMapping }>;
+  /** The job as people search it, read before "tools": "AI receptionist". */
+  heading: string;
+}
+
+const { tools, heading } = Astro.props;
+const checked = latestCheck(tools);
+
+const MODEL: Record<Tool['pricing']['model'], string> = {
+  flat: 'Monthly plan',
+  'per-seat': 'Per seat',
+  'per-minute': 'Per minute',
+  'per-call': 'Per call',
+  usage: 'Usage-based',
+  'contact-sales': 'Ask the vendor',
+};
+
+const trial = (t: Tool) => (t.pricing.freeTrial === true ? 'Yes' : t.pricing.freeTrial === false ? 'No' : '—');
+const rel = (t: Tool) => (t.affiliate ? 'nofollow sponsored noopener' : 'nofollow noopener');
+const date = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+
+{
+  tools.length > 0 && (
+    <section class="mt-12" id="tools">
+      <h2 class="text-2xl">
+        {tools.length} dedicated {heading} {tools.length === 1 ? 'tool' : 'tools'}
+      </h2>
+      <p class="text-muted-foreground mt-1 mb-6 text-sm">
+        Products built for this job, ranked by how well they fit it. Prices and features come from
+        each vendor's own website{checked && <>, checked {date(checked)}</>}. We read the sites; we
+        have not used the products.
+      </p>
+
+      {/* The comparison at a glance. Scrolls sideways on a phone rather than
+          squeezing four columns into one. */}
+      <div class="border-ink bg-card overflow-x-auto rounded-lg border-[1.5px]">
+        <table class="w-full min-w-[34rem] text-left text-sm">
+          <thead class="border-border border-b">
+            <tr class="eyebrow text-muted-foreground">
+              <th scope="col" class="px-4 py-3 font-normal">Tool</th>
+              <th scope="col" class="px-4 py-3 font-normal">Price from</th>
+              <th scope="col" class="px-4 py-3 font-normal">Pricing</th>
+              <th scope="col" class="px-4 py-3 font-normal">Free trial</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tools.map((t) => (
+              <tr class="border-border border-b last:border-b-0">
+                <th scope="row" class="px-4 py-3 font-semibold">
+                  <a href={`#tool-${t.slug}`} class="hover:underline hover:underline-offset-2">
+                    {t.name}
+                  </a>
+                </th>
+                <td class="px-4 py-3 font-mono text-[13px]">{t.pricing.from ?? '—'}</td>
+                <td class="px-4 py-3">{MODEL[t.pricing.model]}</td>
+                <td class="px-4 py-3">{trial(t)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="mt-6 space-y-4">
+        {tools.map((t) => (
+          <article id={`tool-${t.slug}`} class="border-border bg-card scroll-mt-6 rounded-lg border p-5 sm:p-6">
+            <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+              <h3 class="text-lg leading-tight">
+                <a href={t.url} rel={rel(t)} class="hover:decoration-hi-vis hover:underline hover:decoration-2 hover:underline-offset-4">
+                  {t.name}
+                </a>
+              </h3>
+              <p class="text-muted-foreground font-mono text-xs">
+                {t.pricing.from ? `from ${t.pricing.from}` : 'price on request'}
+              </p>
+            </div>
+            <p class="text-muted-foreground mt-0.5 text-sm">by {t.vendor}</p>
+
+            <p class="prose-editorial mt-3 text-[15px]">{t.summary}</p>
+
+            <h4 class="eyebrow text-muted-foreground mt-5">Why it fits</h4>
+            <p class="prose-editorial mt-1.5 text-[15px]">{t.mapping.fitReason}</p>
+
+            <h4 class="eyebrow text-muted-foreground mt-5">What the vendor says it does</h4>
+            <ul class="mt-2 space-y-1.5">
+              {t.facts.map((f) => (
+                <li class="flex gap-2.5 text-[15px]">
+                  <span class="text-muted-foreground shrink-0" aria-hidden="true">—</span>
+                  <span>
+                    {f.claim}{' '}
+                    <a href={f.source} rel="nofollow noopener" class="text-muted-foreground text-xs underline underline-offset-2">
+                      source
+                    </a>
+                  </span>
+                </li>
+              ))}
+            </ul>
+
+            <p class="text-muted-foreground mt-5 text-xs">
+              Pricing from{' '}
+              <a href={t.pricing.source} rel="nofollow noopener" class="underline underline-offset-2">
+                {t.vendor}'s own page
+              </a>
+              , checked {date(t.pricing.checkedAt)}.
+              {t.affiliate && ' We may earn a commission if you sign up through this link; it does not affect the order.'}
+            </p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}

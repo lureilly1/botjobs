@@ -74,6 +74,9 @@ export const GET: APIRoute = async () => {
 
   for (const job of jobs) {
     entries.push({ path: urls.job(job.slug), priority: job.bots.length ? '0.9' : '0.7' });
+    for (const segment of job.segments ?? []) {
+      entries.push({ path: urls.jobSegment(job.slug, segment.slug), priority: '0.8' });
+    }
   }
 
   for (const bot of bots.filter(isBotIndexable)) {

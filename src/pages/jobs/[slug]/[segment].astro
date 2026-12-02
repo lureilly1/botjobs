@@ -1,0 +1,97 @@
+---
+import Base from '@/layouts/Base.astro';
+import ToolsSection from '@/components/ToolsSection.astro';
+import JsonLd from '@/components/JsonLd.astro';
+import { FRAMEWORK, urls } from '@/config';
+import { getJob, botsForJob, categoryLabel, toolsFor, industryLabel } from '@/lib/data';
+import { breadcrumbs, collectionNode } from '@/lib/seo';
+
+/*
+ * AN INDUSTRY PAGE: /jobs/ai-receptionist/dental.
+ *
+ * The same job, for one industry, because that is how people search it ("ai
+ * dental receptionist", "ai receptionist for medical office") and because the
+ * job genuinely differs by industry: what a dental front desk has to handle is
+ * not what a law firm's does.
+ *
+ * Each one has to earn its URL. The validator requires its own intro and at
+ * least three tools whose vendors market to that industry on their own sites,
+ * with the quote to show it. Without that it would be the job page with a
+ * different title, which is the thin-content pattern this site exists to avoid.
+ */
+
+const job = await getJob(Astro.params.slug!);
+const segment = job?.segments?.find((s) => s.slug === Astro.params.segment);
+if (!job || !segment) return new Response(null, { status: 404 });
+
+const tools = toolsFor(segment.tools);
+const bots = botsForJob(job);
+const label = categoryLabel(job.category);
+const others = (job.segments ?? []).filter((s) => s.slug !== segment.slug);
+const path = urls.jobSegment(job.slug, segment.slug);
+
+const title = `Best ${segment.searchTerm}: ${tools.length} tools compared`;
+const description = `${tools.length} ${job.title.toLowerCase()} tools whose vendors build for ${industryLabel(segment.industry).toLowerCase()}, with prices and features taken from each vendor's own site.`;
+---
+
+<Base title={title} description={description} canonical={path}>
+  <JsonLd
+    data={[
+      collectionNode({
+        name: `${segment.searchTerm} tools`,
+        path,
+        description,
+        items: tools.map((t) => ({ name: t.name, path: `${path}#tool-${t.slug}` })),
+      }),
+      breadcrumbs([
+        { name: 'Jobs', path: urls.jobs() },
+        { name: job.title, path: urls.job(job.slug) },
+        { name: segment.title, path },
+      ]),
+    ]}
+  />
+
+  <article class="mx-auto max-w-3xl px-4 pt-10 pb-16 sm:px-6 sm:pt-14">
+    <nav class="text-muted-foreground mb-6 text-sm" aria-label="Breadcrumb">
+      <a href={urls.jobs()} class="hover:text-foreground">Jobs</a>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <a href={urls.job(job.slug)} class="hover:text-foreground">{job.title}</a>
+    </nav>
+
+    <p class="eyebrow text-muted-foreground">{label} · {segment.title}</p>
+    <h1 class="mt-3 text-[2rem] leading-[1.05] sm:text-[2.6rem]">
+      Best <span class="marker">{segment.searchTerm}</span>
+    </h1>
+
+    <div class="prose-editorial mt-6 max-w-none space-y-4">
+      {segment.intro.split('\n\n').map((para) => <p>{para}</p>)}
+    </div>
+
+    <ToolsSection tools={tools} heading={segment.searchTerm} />
+
+    <section class="border-border mt-12 rounded-lg border border-dashed p-5">
+      <h2 class="text-lg">Not tied to {industryLabel(segment.industry).toLowerCase()}?</h2>
+      <p class="prose-editorial mt-1.5 text-sm">
+        The <a href={urls.job(job.slug)} class="underline underline-offset-2">{job.title.toLowerCase()} page</a>{' '}
+        compares every tool we list for the job
+        {bots.length > 0 && <>, and the {bots.length} {FRAMEWORK} {bots.length === 1 ? 'template' : 'templates'} people have shared for it</>}.
+      </p>
+      {
+        others.length > 0 && (
+          <ul class="mt-4 flex flex-wrap gap-2">
+            {others.map((s) => (
+              <li>
+                <a
+                  href={urls.jobSegment(job.slug, s.slug)}
+                  class="border-border bg-card hover:border-ink inline-block rounded-full border px-3 py-1.5 text-[13px] font-medium transition-colors"
+                >
+                  {s.searchTerm}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </section>
+  </article>
+</Base>
