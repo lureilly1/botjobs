@@ -1,0 +1,62 @@
+{
+  "slug": "dialzara",
+  "name": "Dialzara",
+  "vendor": "Dialzara LLC",
+  "url": "https://dialzara.com/",
+  "summary": "An AI receptionist for small service businesses that answers on a forwarded number, books appointments, screens spam and emails or texts call summaries. Plans are sold by included minutes.",
+  "pricing": {
+    "from": "$29/month",
+    "model": "usage",
+    "freeTrial": true,
+    "source": "https://dialzara.com/",
+    "quote": "Plans start at $29/month for Business Lite, which includes 60 minutes of talk time (then $0.48/min).",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Every plan includes a 7-day free trial",
+      "quote": "Every plan includes 24/7 answering, unlimited simultaneous calls, call recordings and summaries, and a 7-day free trial.",
+      "source": "https://dialzara.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Books appointments with Google Calendar sync",
+      "quote": "AI Appointment Scheduling Book appointments automatically with Google Calendar sync.",
+      "source": "https://dialzara.com/industries/dental-offices",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Passes dental appointment data to Dentrix, Eaglesoft or Open Dental via email, SMS or webhook",
+      "quote": "Dialzara sends appointment and patient data via email, SMS, or webhook, compatible with popular dental PMS platforms like Dentrix, Eaglesoft, and Open Dental.",
+      "source": "https://dialzara.com/industries/dental-offices",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Triages dental emergencies and escalates to the on-call dentist",
+      "quote": "True emergencies are escalated to your on-call dentist immediately. Non-urgent concerns are scheduled for next-day appointments.",
+      "source": "https://dialzara.com/industries/dental-offices",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Collects insurance carrier, member ID and group number",
+      "quote": "Dialzara collects insurance details (carrier, member ID, group number) from callers.",
+      "source": "https://dialzara.com/industries/dental-offices",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Answers in 10 languages with auto-detection",
+      "quote": "Multilingual Support Serve callers in 10 languages with auto-detection.",
+      "source": "https://dialzara.com/industries/dental-offices",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "dental",
+      "quote": "AI Answering Service for Dental Offices New patient inquiries, scheduling changes, and emergency toothache calls compete for your front desk's attention.",
+      "source": "https://dialzara.com/industries/dental-offices",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

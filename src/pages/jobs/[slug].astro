@@ -1,10 +1,12 @@
 ---
 import Base from '@/layouts/Base.astro';
 import BotCard from '@/components/BotCard.astro';
+import ToolsSection from '@/components/ToolsSection.astro';
 import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button';
 import { FRAMEWORK, urls, REPO } from '@/config';
-import { getJob, getJobs, botsForJob, categoryLabel } from '@/lib/data';
+import { getJob, getJobs, botsForJob, categoryLabel, toolsFor } from '@/lib/data';
+import { midSentence } from '@/lib/utils';
 import JsonLd from '@/components/JsonLd.astro';
 import PostJobDialog from '@/components/PostJobDialog.astro';
 import SubmittedNotice from '@/components/SubmittedNotice.astro';
@@ -15,6 +17,7 @@ const job = await getJob(Astro.params.slug!);
 if (!job) return new Response(null, { status: 404 });
 
 const bots = botsForJob(job);
+const tools = toolsFor(job.tools);
 const allJobs = await getJobs();
 const related = job.relatedJobs
   .map((slug) => allJobs.find((j) => j.slug === slug))
@@ -52,10 +55,25 @@ const label = categoryLabel(job.category);
  */
 const heading = (!isOpen && job.searchTerm) || job.title;
 const count = `${bots.length} ${bots.length === 1 ? 'candidate' : 'candidates'}`;
-const title = isOpen ? `${job.title}: no bot does this yet` : `${heading} bots: ${count}, ranked`;
+const term = job.searchTerm ?? midSentence(job.title);
+
+/*
+ * A job with dedicated tools is a buying comparison, and is titled as one —
+ * "Best AI receptionist: 8 tools and 2 bots compared" — because that is the
+ * query its searchers type. A job with bots only keeps the candidates title.
+ */
+const hasTools = !isOpen && tools.length > 0;
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+const title = isOpen
+  ? `${job.title}: no bot does this yet`
+  : hasTools
+    ? `Best ${heading}: ${plural(tools.length, 'tool', 'tools')} and ${plural(bots.length, 'bot', 'bots')} compared`
+    : `${heading} bots: ${count}, ranked`;
 const description = isOpen
-  ? `Nobody has built a bot for ${job.title.toLowerCase()} worth recommending yet. Here is what the job involves and what one would need to do.`
-  : `${count} for ${job.searchTerm ?? job.title.toLowerCase()}, ranked, with the sources and evidence behind each.`;
+  ? `Nobody has built a bot for ${midSentence(job.title)} worth recommending yet. Here is what the job involves and what one would need to do.`
+  : hasTools
+    ? `${plural(tools.length, 'dedicated tool', 'dedicated tools')} and ${plural(bots.length, `${FRAMEWORK} template`, `${FRAMEWORK} templates`)} for ${term}, with prices and features taken from each vendor's own site.`
+    : `${count} for ${term}, ranked, with the sources and evidence behind each.`;
 ---
 
 <Base
@@ -98,7 +116,7 @@ const description = isOpen
     </div>
 
     <h1 class="mt-3 text-[2rem] leading-[1.05] sm:text-[2.6rem]">
-      {isOpen ? job.title : <>Best <span class="marker">{heading}</span> bots</>}
+      {isOpen ? job.title : hasTools ? <>Best <span class="marker">{heading}</span> tools and bots</> : <>Best <span class="marker">{heading}</span> bots</>}
     </h1>
 
     <p class="text-muted-foreground mt-3 font-mono text-sm">{job.searchIntent}</p>
@@ -129,6 +147,28 @@ const description = isOpen
       )
     }
 
+    {
+      job.segments && job.segments.length > 0 && (
+        <nav class="mt-8" aria-label="By industry">
+          <h2 class="eyebrow text-muted-foreground">By industry</h2>
+          <ul class="mt-2.5 flex flex-wrap gap-2">
+            {job.segments.map((s) => (
+              <li>
+                <a
+                  href={urls.jobSegment(job.slug, s.slug)}
+                  class="border-ink bg-hi-vis/25 hover:bg-hi-vis inline-block rounded-full border px-3 py-1.5 text-[13px] font-medium transition-colors"
+                >
+                  {s.searchTerm}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+
+    <ToolsSection tools={tools} heading={term} />
+
     {/* THE FRAMEWORK SECTION. The page is about the job; this is the part of it
         that is about a particular product. A second framework lands as a
         sibling section here, not as a second site. */}
@@ -136,8 +176,15 @@ const description = isOpen
       bots.length > 0 && (
         <section class="mt-12">
           <h2 class="text-2xl">
-            {bots.length} {FRAMEWORK} {bots.length === 1 ? 'candidate' : 'candidates'}
+            {hasTools && 'Or build it with a '}
+            {hasTools ? FRAMEWORK : <>{bots.length} {FRAMEWORK} {bots.length === 1 ? 'candidate' : 'candidates'}</>}
           </h2>
+          {hasTools && (
+            <p class="prose-editorial mt-2 text-[15px]">
+              {plural(bots.length, 'template', 'templates')} people have shared for this job. More
+              adjustable than a product and less finished: you set it up, and you own what it does.
+            </p>
+          )}
           <p class="text-muted-foreground mt-1 mb-6 text-sm">
             Ranked by how well they fit this job, not by popularity.
           </p>

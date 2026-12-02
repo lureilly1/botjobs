@@ -1,0 +1,56 @@
+{
+  "slug": "rondah",
+  "name": "Rondah",
+  "vendor": "Sundown Technologies Inc.",
+  "url": "https://www.rondah.ai/",
+  "summary": "An AI receptionist for dental practices and groups in the US and Canada. It books into supported practice management systems, answers in English, Spanish or French, and logs each call with a transcript and follow-up list.",
+  "pricing": {
+    "from": null,
+    "model": "contact-sales",
+    "freeTrial": null,
+    "source": "https://www.rondah.ai/",
+    "quote": "We quote for the coverage your practice needs. Bring your locations, typical call volume, PMS and the tasks you want Rondah to handle.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Books into Dentrix, Open Dental, Eaglesoft, Denticon and other listed PMS",
+      "quote": "Rondah reads availability and books into your practice management system. Works with Dentrix, Open Dental, Eaglesoft, Denticon, Sensei, ABELDent, Tracker, TDO and other systems in our integrations directory.",
+      "source": "https://www.rondah.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Every practice signs a BAA",
+      "quote": "Yes. Every practice signs a BAA with us.",
+      "source": "https://www.rondah.ai/pricing",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Answers and books in English, Spanish or French",
+      "quote": "Rondah hears English, Spanish or French in the caller's first words, and answers and books in it.",
+      "source": "https://www.rondah.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Transfers clinical questions or staff requests, or takes a message",
+      "quote": "For a clinical question or a caller who asks for staff, Rondah follows your transfer instructions or takes a message for your team.",
+      "source": "https://www.rondah.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Month to month with no setup fee",
+      "quote": "No. Month to month, no setup fee, cancel anytime.",
+      "source": "https://www.rondah.ai/pricing",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "dental",
+      "quote": "Rondah is an AI dental receptionist that helps your team answer calls, book supported appointments and understand what happens next.",
+      "source": "https://www.rondah.ai/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

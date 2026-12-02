@@ -1,0 +1,55 @@
+{
+  "slug": "artisan-ava",
+  "name": "Ava",
+  "vendor": "Artisan AI Inc.",
+  "url": "https://www.artisan.co/",
+  "summary": "Artisan's outbound agent Ava finds and researches ICP accounts, runs cold, warm and signal-based campaigns over email, LinkedIn and paid ads, handles replies and books meetings for reps. Sold as a custom plan, optionally alongside Artisan's inbound agent.",
+  "pricing": {
+    "from": null,
+    "model": "contact-sales",
+    "freeTrial": null,
+    "source": "https://www.artisan.co/pricing",
+    "quote": "Ava runs outbound. Aaron converts inbound. Hire one or both, and we'll build a plan around your pipeline.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Researches buyers, reaches them by email, LinkedIn and paid ads, replies and books meetings",
+      "quote": "Finds and researches ideal buyers Runs cold, warm and signal plays Reaches email, LinkedIn and paid ads Replies and books meetings",
+      "source": "https://www.artisan.co/pricing",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Briefs human reps for calls on a built-in dialer",
+      "quote": "Briefs your reps for calls on built-in dialer",
+      "source": "https://www.artisan.co/pricing",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Finds ICP contacts and local businesses and fills missing contact data",
+      "quote": "Find the companies and contacts that fit your ICP. Find local businesses in the markets you serve. Fill missing contact and company details.",
+      "source": "https://www.artisan.co/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Your team sets the rules and takes conversations that need a person",
+      "quote": "Your team sets the rules and takes the conversations that need a person.",
+      "source": "https://www.artisan.co/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Honours CRM do-not-contact lists and includes an opt-out in every message",
+      "quote": "Least-privilege CRM permissions, in writing Do-not-contact lists from your CRM Opt-out in every message",
+      "source": "https://www.artisan.co/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "States SOC 2 Type II certification",
+      "quote": "Third-party pen test report SOC 2 Type II certified Export at contract end",
+      "source": "https://www.artisan.co/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [],
+  "affiliate": false
+}

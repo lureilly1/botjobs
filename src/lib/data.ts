@@ -5,6 +5,7 @@ import {
   INTEGRATIONS,
   INTEGRATION_MIN_BOTS,
   INTEGRATION_MIN_PLACED,
+  INDUSTRIES,
 } from './records.js';
 import type { EvidenceLevel } from '@/config';
 
@@ -62,9 +63,59 @@ export interface Job {
   wouldNeed?: string[];
   relatedJobs: string[];
   integrations: string[];
+  /**
+   * Dedicated products that do this job, ranked like the bots. Optional, and
+   * they never change `status`, which is about whether a bot has been put
+   * forward. See TOOLS in records.js.
+   */
+  tools?: ToolMapping[];
+  /** Industry pages under this job, e.g. /jobs/ai-receptionist/dental. */
+  segments?: JobSegment[];
   publish: boolean;
   /** Derived, never stored. See records.js — it must not drift from `bots`. */
   status: 'open' | 'filled';
+}
+
+export interface ToolMapping {
+  toolSlug: string;
+  rank: number;
+  /** Why it fits this job, and its honest limit. Our words. */
+  fitReason: string;
+}
+
+export interface JobSegment {
+  slug: string;
+  industry: string;
+  /** "Dental practices" — the industry as a heading. */
+  title: string;
+  /** The phrase people search for this industry page, e.g. "AI dental receptionist". */
+  searchTerm: string;
+  intro: string;
+  tools: ToolMapping[];
+}
+
+/** One fact about a tool, with the vendor's own words that support it. */
+export interface ToolEvidence {
+  source: string;
+  /** Stored for re-checking, never rendered. */
+  quote: string;
+  checkedAt: string;
+}
+
+export interface Tool {
+  slug: string;
+  name: string;
+  vendor: string;
+  url: string;
+  summary: string;
+  pricing: ToolEvidence & {
+    from: string | null;
+    model: 'flat' | 'per-seat' | 'per-minute' | 'per-call' | 'usage' | 'contact-sales';
+    freeTrial: boolean | null;
+  };
+  facts: Array<ToolEvidence & { claim: string }>;
+  industries: Array<ToolEvidence & { industry: string }>;
+  affiliate: boolean;
 }
 
 export interface Bot {
@@ -114,6 +165,34 @@ const allJobs: Job[] = Object.values(jobModules).map((job) => ({
 }));
 
 const allBots: Bot[] = Object.values(botModules);
+
+const toolModules = import.meta.glob<Tool>('../../data/tools/*.json', {
+  eager: true,
+  import: 'default',
+});
+
+const toolsBySlug = new Map(Object.values(toolModules).map((t) => [t.slug, t]));
+
+export function industryLabel(key: string): string {
+  return (INDUSTRIES as Record<string, string>)[key] ?? key;
+}
+
+/** A job's (or a segment's) tools, best fit first, each with its mapping. */
+export function toolsFor(mappings: ToolMapping[] | undefined): Array<Tool & { mapping: ToolMapping }> {
+  return (mappings ?? [])
+    .slice()
+    .sort((a, b) => a.rank - b.rank)
+    .flatMap((mapping) => {
+      const tool = toolsBySlug.get(mapping.toolSlug);
+      return tool ? [{ ...tool, mapping }] : [];
+    });
+}
+
+/** The newest check date across a set of tools, for "checked on" lines. */
+export function latestCheck(tools: Tool[]): string | null {
+  const dates = tools.flatMap((t) => [t.pricing.checkedAt, ...t.facts.map((f) => f.checkedAt)]);
+  return dates.length ? dates.sort().at(-1)! : null;
+}
 
 const botsBySlug = new Map(allBots.map((b) => [b.slug, b]));
 

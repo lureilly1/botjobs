@@ -11,7 +11,7 @@
     "name": "bot.store",
     "url": "https://bot.store/bots/after-hours-receptionist"
   },
-  "description": null,
+  "description": "Covers the hours a small business is shut: takes down enquiries as leads, schedules callbacks, and passes on anything that looks like a genuine emergency. The listing does not say which channels it watches, so check that it covers the one your customers actually use before relying on it overnight.",
   "official": {
     "title": "After-Hours Receptionist by Robert",
     "description": "SMB lead capture and appointment booking assistant for when the business is closed. Captures visitor leads, books callbacks, escalates true emergencies,...",

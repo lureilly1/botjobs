@@ -1,0 +1,56 @@
+{
+  "slug": "dentina",
+  "name": "Dentina",
+  "vendor": "Dentina.ai",
+  "url": "https://www.dentina.ai/",
+  "summary": "An AI receptionist for dental practices that books, reschedules and confirms appointments directly in the practice management system, and also runs confirmation and recall calls. Per-location pricing quoted on a demo.",
+  "pricing": {
+    "from": null,
+    "model": "contact-sales",
+    "freeTrial": true,
+    "source": "https://www.dentina.ai/pricing",
+    "quote": "Custom pricing · Bundle discussed on your demo Multi-location dashboard · RBAC · audit logs · API/webhooks · dedicated success manager · cross-office routing. Book a demo to start your 30-day free trial.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Works with Dentrix, Eaglesoft, Open Dental, Curve and Denticon",
+      "quote": "30-day Free trial · Cancel anytime · No setup fee Works with Dentrix, Eaglesoft, Open Dental, Curve, Denticon & more",
+      "source": "https://www.dentina.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Writes bookings back to the PMS during the call; vendor states HIPAA compliance",
+      "quote": "Dentina takes an action — booking, rescheduling, confirming, and writing back to your PMS in the same call. She’s also instant (no hold times), HIPAA-compliant by design",
+      "source": "https://www.dentina.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Flat per-location subscription with unlimited calls",
+      "quote": "Unlimited calls. Flat pricing. Per-location subscription. Take every call without watching the meter.",
+      "source": "https://www.dentina.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Warm transfers only on Premium; Standard takes a message",
+      "quote": "On Premium, you configure transfers per call type, time of day, or urgency.",
+      "source": "https://www.dentina.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Standard answers in English and Spanish; Premium up to 57 languages",
+      "quote": "Standard: English + Spanish. Premium: up to 57 languages with native fluency",
+      "source": "https://www.dentina.ai/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "dental",
+      "quote": "Dentina is the leading AI dental receptionist built by a dentist — she books the calls you miss and calls patients to confirm and book recalls.",
+      "source": "https://www.dentina.ai/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

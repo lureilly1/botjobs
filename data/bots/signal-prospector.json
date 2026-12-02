@@ -13,7 +13,7 @@
     "name": "bot.store",
     "url": "https://bot.store/bots/signal-prospector"
   },
-  "description": null,
+  "description": "Watches your CRM and product data for accounts and people that have just shown intent, ranks them, and drafts the opening message. It runs on a schedule and explains why each account surfaced, so it fits a team that already has usage or pipeline data worth mining.",
   "official": {
     "title": "Signal Prospector",
     "description": "Finds the accounts and people in your CRM and product data that just showed intent, ranks them, and drafts the first touch. Runs on a schedule, explains...",

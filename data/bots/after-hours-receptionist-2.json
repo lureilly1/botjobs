@@ -11,7 +11,7 @@
     "name": "bot.store",
     "url": "https://bot.store/bots/after-hours-receptionist-2"
   },
-  "description": null,
+  "description": "Triages enquiries that arrive outside working hours in its own inbox and prepares holding replies, which you read and send yourself. Nothing goes out without you, so it suits a written-enquiry business that wants the morning backlog sorted rather than a phone answered.",
   "official": {
     "title": "After-Hours Receptionist by Johannes",
     "description": "Built for Grok Bot. Sorts after-hours inquiries in the bot's own inbox and drafts holding replies for you to review and send yourself.",

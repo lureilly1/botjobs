@@ -14,7 +14,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateBot, validateJob, validateDataset, jobStatus } from '../src/lib/records.js';
+import { validateBot, validateJob, validateTool, validateDataset, jobStatus } from '../src/lib/records.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const QUIET = process.argv.includes('--quiet');
@@ -44,9 +44,9 @@ async function loadDir(kind) {
   return { records, failures };
 }
 
-const [jobsLoad, botsLoad] = await Promise.all([loadDir('jobs'), loadDir('bots')]);
+const [jobsLoad, botsLoad, toolsLoad] = await Promise.all([loadDir('jobs'), loadDir('bots'), loadDir('tools')]);
 
-const problems = [...jobsLoad.failures, ...botsLoad.failures];
+const problems = [...jobsLoad.failures, ...botsLoad.failures, ...toolsLoad.failures];
 
 for (const { slug, file, record } of botsLoad.records) {
   const errors = validateBot(record, slug);
@@ -58,7 +58,12 @@ for (const { slug, file, record } of jobsLoad.records) {
   if (errors.length) problems.push({ file, errors });
 }
 
-problems.push(...validateDataset(jobsLoad.records, botsLoad.records));
+for (const { slug, file, record } of toolsLoad.records) {
+  const errors = validateTool(record, slug);
+  if (errors.length) problems.push({ file, errors });
+}
+
+problems.push(...validateDataset(jobsLoad.records, botsLoad.records, toolsLoad.records));
 
 /* ------------------------------------------------------------------ report */
 
@@ -90,7 +95,7 @@ if (!QUIET) {
   console.log(green(bold('✓ all records valid')));
   console.log(
     dim(
-      `  ${botsLoad.records.length} bots · ${jobs.length} jobs ` +
+      `  ${botsLoad.records.length} bots · ${toolsLoad.records.length} tools · ${jobs.length} jobs ` +
         `(${published.length} published, ${open.length} open, ${drafted.length} with drafted intros)`
     )
   );

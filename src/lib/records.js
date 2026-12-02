@@ -106,6 +106,128 @@ const MIN_WOULD_NEED = 3;
 /** A requirement shorter than this cannot be specific enough to build against. */
 const MIN_WOULD_NEED_CHARS = 40;
 
+/* -------------------------------------------------------------------- tools */
+
+/**
+ * TOOLS: the dedicated products that do a job, listed beside the Grok Bots.
+ *
+ * A search like "best ai receptionist" is somebody choosing a product, and the
+ * pages that rank for it compare products. A page of Grok Bots alone does not
+ * answer it. So a job can put forward tools as well as bots, held to the same
+ * standard: our own words for anything we say, and every fact taken from the
+ * vendor's own website with the quote and URL that support it.
+ *
+ * Quotes are stored but never rendered. They exist so a fact can be re-checked
+ * against its page (docs/data-sourcing.md), not to republish vendor copy.
+ */
+export const PRICING_MODELS = ['flat', 'per-seat', 'per-minute', 'per-call', 'usage', 'contact-sales'];
+
+/**
+ * Industries a job can be split by. The key is what a tool's `industries`
+ * entries and a job segment's `industry` field refer to.
+ */
+export const INDUSTRIES = {
+  dental: 'Dental practices',
+  medical: 'Medical offices',
+  legal: 'Law firms',
+  'home-services': 'Home services',
+  'real-estate': 'Real estate',
+};
+
+/** A tool with fewer facts than this is a name and a link, not a listing. */
+const MIN_TOOL_FACTS = 3;
+
+/** An industry page with fewer tools than this is a thin copy of its job page. */
+export const MIN_SEGMENT_TOOLS = 3;
+
+/** Quotes long enough to support a claim alone, short enough not to be a copy. */
+const QUOTE_WORDS = [3, 60];
+
+const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+
+/**
+ * Keys that would turn a listing into a review. The site never invents a
+ * rating, and a tool record is where one would be most tempting to add.
+ */
+const FORBIDDEN_TOOL_KEYS = ['rating', 'score', 'stars', 'reviewCount'];
+
+function validateEvidence(ev, where, e) {
+  if (!isPlainObject(ev)) return e.push(`${where}: not an object`);
+  if (!/^https:\/\//.test(ev.source ?? '')) e.push(`${where}.source: must be an https URL on the vendor's site`);
+  if (!isNonEmptyString(ev.quote)) e.push(`${where}.quote: required — the vendor's own words that support this`);
+  else {
+    const words = ev.quote.trim().split(/\s+/).length;
+    if (words < QUOTE_WORDS[0] || words > QUOTE_WORDS[1])
+      e.push(`${where}.quote: ${words} words, needs ${QUOTE_WORDS[0]}-${QUOTE_WORDS[1]}`);
+  }
+  if (!DATE_RE.test(ev.checkedAt ?? '')) e.push(`${where}.checkedAt: required, YYYY-MM-DD`);
+}
+
+/**
+ * @param {any} tool
+ * @param {string} filenameSlug
+ * @returns {string[]}
+ */
+export function validateTool(tool, filenameSlug) {
+  const e = [];
+  if (!isPlainObject(tool)) return ['record is not an object'];
+
+  if (!SLUG_RE.test(tool.slug ?? '')) e.push('slug: must be lowercase-hyphenated');
+  else if (tool.slug !== filenameSlug) e.push(`slug: "${tool.slug}" does not match filename "${filenameSlug}"`);
+  if (!isNonEmptyString(tool.name)) e.push('name: required');
+  if (!isNonEmptyString(tool.vendor)) e.push('vendor: required');
+  if (!/^https:\/\//.test(tool.url ?? '')) e.push('url: must be an https URL');
+  if (!isNonEmptyString(tool.summary) || tool.summary.trim().length < 60)
+    e.push('summary: required, at least 60 characters, in our own words');
+  if (typeof tool.affiliate !== 'boolean') e.push('affiliate: required boolean');
+
+  for (const key of FORBIDDEN_TOOL_KEYS)
+    if (key in tool) e.push(`${key}: not allowed — we do not rate tools we have not used`);
+
+  const p = tool.pricing;
+  if (!isPlainObject(p)) e.push('pricing: required');
+  else {
+    if (!PRICING_MODELS.includes(p.model)) e.push(`pricing.model: must be one of ${PRICING_MODELS.join(', ')}`);
+    if (p.model === 'contact-sales') {
+      if (p.from !== null) e.push('pricing.from: must be null when the model is contact-sales');
+    } else if (!isNonEmptyString(p.from)) e.push('pricing.from: required unless the model is contact-sales');
+    if (![true, false, null].includes(p.freeTrial)) e.push('pricing.freeTrial: true, false or null');
+    validateEvidence(p, 'pricing', e);
+  }
+
+  if (!isArray(tool.facts) || tool.facts.length < MIN_TOOL_FACTS)
+    e.push(`facts: at least ${MIN_TOOL_FACTS} required`);
+  else
+    tool.facts.forEach((f, i) => {
+      if (!isNonEmptyString(f?.claim)) e.push(`facts[${i}].claim: required`);
+      validateEvidence(f, `facts[${i}]`, e);
+    });
+
+  if (!isArray(tool.industries)) e.push('industries: required array (may be empty)');
+  else
+    tool.industries.forEach((ind, i) => {
+      if (!(ind?.industry in INDUSTRIES))
+        e.push(`industries[${i}].industry: must be one of ${Object.keys(INDUSTRIES).join(', ')}`);
+      validateEvidence(ind, `industries[${i}]`, e);
+    });
+
+  return e;
+}
+
+/** A job's tool mapping: the same shape as its bot mapping, minus the score. */
+function validateToolMappings(list, where, e) {
+  if (!isArray(list)) return e.push(`${where}: must be an array`);
+  const ranks = [];
+  list.forEach((t, i) => {
+    if (!isPlainObject(t)) return e.push(`${where}[${i}]: not an object`);
+    if (!SLUG_RE.test(t.toolSlug ?? '')) e.push(`${where}[${i}].toolSlug: invalid slug`);
+    if (!isNonEmptyString(t.fitReason)) e.push(`${where}[${i}].fitReason: required`);
+    if (typeof t.rank !== 'number') e.push(`${where}[${i}].rank: required number`);
+    else ranks.push(t.rank);
+  });
+  if (new Set(ranks).size !== ranks.length) e.push(`${where}: duplicate rank values`);
+}
+
 /* ------------------------------------------------------------------ helpers */
 
 const isPlainObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -312,6 +434,35 @@ export function validateJob(job, filenameSlug) {
   if (!isArray(job.relatedJobs)) e.push('relatedJobs: required array');
   if (!isArray(job.integrations)) e.push('integrations: required array');
 
+  // Optional. Tools sit beside the bots; they never change the job's status,
+  // which is about whether a bot has been put forward.
+  if (job.tools !== undefined) validateToolMappings(job.tools, 'tools', e);
+
+  // Industry pages, e.g. /jobs/ai-receptionist/dental. Each has to earn its
+  // URL: its own intro and enough tools that market to that industry, or it is
+  // the job page again with a different title.
+  if (job.segments !== undefined) {
+    if (!isArray(job.segments)) e.push('segments: must be an array');
+    else {
+      const seen = new Set();
+      job.segments.forEach((s, i) => {
+        const w = `segments[${i}]`;
+        if (!isPlainObject(s)) return e.push(`${w}: not an object`);
+        if (!SLUG_RE.test(s.slug ?? '')) e.push(`${w}.slug: must be lowercase-hyphenated`);
+        else if (seen.has(s.slug)) e.push(`${w}.slug: duplicate`);
+        else seen.add(s.slug);
+        if (!(s.industry in INDUSTRIES)) e.push(`${w}.industry: must be one of ${Object.keys(INDUSTRIES).join(', ')}`);
+        if (!isNonEmptyString(s.title)) e.push(`${w}.title: required`);
+        if (!isNonEmptyString(s.searchTerm)) e.push(`${w}.searchTerm: required`);
+        if (!isNonEmptyString(s.intro) || s.intro.trim().length < MIN_INTRO_CHARS)
+          e.push(`${w}.intro: needs at least ${MIN_INTRO_CHARS} characters of its own`);
+        validateToolMappings(s.tools, `${w}.tools`, e);
+        if (isArray(s.tools) && s.tools.length < MIN_SEGMENT_TOOLS)
+          e.push(`${w}.tools: ${s.tools.length}, needs at least ${MIN_SEGMENT_TOOLS}`);
+      });
+    }
+  }
+
   // THE SELF-CONTRADICTION CHECK.
   //
   // An open-job intro earns its page by saying nothing good exists yet. The
@@ -394,10 +545,12 @@ export function validateJob(job, filenameSlug) {
  *
  * @param {{slug: string, record: any}[]} jobs
  * @param {{slug: string, record: any}[]} bots
+ * @param {{slug: string, record: any}[]} [tools]
  * @returns {{file: string, errors: string[]}[]}
  */
-export function validateDataset(jobs, bots) {
+export function validateDataset(jobs, bots, tools = []) {
   const problems = [];
+  const toolsBySlug = new Map(tools.map((t) => [t.slug, t.record]));
   const botSlugs = new Set(bots.map((b) => b.slug));
   const jobSlugs = new Set(jobs.map((j) => j.slug));
 
@@ -436,6 +589,21 @@ export function validateDataset(jobs, bots) {
     for (const r of record?.relatedJobs ?? []) {
       if (!jobSlugs.has(r)) errors.push(`relatedJobs: "${r}" has no record in data/jobs/`);
       if (r === slug) errors.push('relatedJobs: a job cannot relate to itself');
+    }
+    for (const t of record?.tools ?? []) {
+      if (t?.toolSlug && !toolsBySlug.has(t.toolSlug)) errors.push(`tools: "${t.toolSlug}" has no record in data/tools/`);
+    }
+    for (const s of record?.segments ?? []) {
+      for (const t of s?.tools ?? []) {
+        const tool = toolsBySlug.get(t?.toolSlug);
+        if (!tool) errors.push(`segments.${s.slug}.tools: "${t?.toolSlug}" has no record in data/tools/`);
+        // An industry page may only put forward a tool that the vendor itself
+        // markets to that industry, with the quote to show it.
+        else if (!(tool.industries ?? []).some((i) => i.industry === s.industry))
+          errors.push(
+            `segments.${s.slug}.tools: "${t.toolSlug}" has no industries entry for "${s.industry}" — the vendor has to say it serves that industry`
+          );
+      }
     }
     if (errors.length) problems.push({ file: `data/jobs/${slug}.json`, errors });
   }

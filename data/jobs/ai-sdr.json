@@ -1,0 +1,94 @@
+{
+  "slug": "ai-sdr",
+  "title": "AI SDR",
+  "category": "sales",
+  "searchIntent": "ai sdr to find prospects and run outbound",
+  "intro": "A sales development rep works the top of the funnel: finding people who might buy, learning enough about each to say something relevant, reaching out, following up, and handing anyone interested to a closer. An AI SDR takes on some or all of that, and the useful question is how much. Some products research and draft, and leave every send to you. Others run whole sequences across email and LinkedIn and book meetings with no person in the loop.\n\nThat line matters more than any feature list. Outbound done badly at volume damages the sending domain, and a burned domain takes your ordinary email down with it. A tool that sends on its own should show how it protects deliverability, how many messages it sends a day, and how a person can stop it. Where the prospect data comes from matters almost as much: a confident message to the wrong person is worse than no message.\n\nThe Grok Bot templates further down mostly sit on the cautious side of that line. They research and draft, and you send. That is less automation, and less to go wrong.",
+  "introCurated": false,
+  "relatedJobs": [
+    "lead-generation",
+    "account-research",
+    "crm-hygiene"
+  ],
+  "integrations": [
+    "linkedin",
+    "gmail"
+  ],
+  "tools": [
+    {
+      "toolSlug": "aisdr",
+      "rank": 1,
+      "fitReason": "Covers the whole SDR loop on its own: finding leads, writing, following up, qualifying replies and booking meetings. Phone is limited to call steps through an Aircall dialer, and replies go out autonomously unless you switch on co-pilot mode."
+    },
+    {
+      "toolSlug": "artisan-ava",
+      "rank": 2,
+      "fitReason": "Fits the outbound SDR job end to end, from list building to booked meeting, and adds paid-ad retargeting most rivals lack. Calls are for your reps, not Ava, and pricing is only available through a sales conversation."
+    },
+    {
+      "toolSlug": "11x-outbound",
+      "rank": 3,
+      "fitReason": "Does the research, writing, follow-up and reply handling of an SDR across email and social. Calls are left to human reps, and no price is published, so it is a demo-led purchase rather than something a small team can switch on."
+    },
+    {
+      "toolSlug": "salesforge-agent-frank",
+      "rank": 4,
+      "fitReason": "Does the full outbound SDR job on email and LinkedIn, with a co-pilot mode for teams that want to see messages first. The vendor itself says it is a poor fit for Fortune 500 targeting and long RFP-driven enterprise sales, and it needs a demo plus two weeks of warm-up before it sends."
+    },
+    {
+      "toolSlug": "valley",
+      "rank": 5,
+      "fitReason": "Does the prospecting, research, writing and follow-up of an SDR, mainly on LinkedIn. A person approves drafts and works the replies; the site does not say the agent answers replies or books meetings itself."
+    },
+    {
+      "toolSlug": "salesgear-ai-sdr",
+      "rank": 6,
+      "fitReason": "Handles the research, writing and sending side of the SDR job at a low per-seat price. It is closer to a rep's assistant than an autonomous SDR: the page does not say it answers replies or books meetings, and LinkedIn steps are manual."
+    }
+  ],
+  "bots": [
+    {
+      "botSlug": "peekaboo-mac",
+      "rank": 1,
+      "fitScore": 85,
+      "fitReason": "The closest template to a full SDR: list building, cold email, LinkedIn, reply handling and meeting booking, plus looking after the sending domains. It assumes someone comfortable at a terminal, not a rep expecting a dashboard."
+    },
+    {
+      "botSlug": "sales-outbound",
+      "rank": 2,
+      "fitScore": 82,
+      "fitReason": "Researches accounts overnight, ranks contacts by intent and drafts email and LinkedIn in your voice, then waits for approval. A sensible split: the bot does the legwork and a person decides what goes out."
+    },
+    {
+      "botSlug": "hermes-sdr",
+      "rank": 3,
+      "fitScore": 74,
+      "fitReason": "Verifies each lead before contact, then works Instagram and email for a high-value offer. Written for Spanish-language outbound, which narrows who it suits."
+    },
+    {
+      "botSlug": "signal-prospector",
+      "rank": 4,
+      "fitScore": 70,
+      "fitReason": "Starts from intent rather than a cold list: it watches CRM and product data, ranks the accounts that moved, and drafts the first touch. Only as good as the data you already have."
+    },
+    {
+      "botSlug": "outbound-prospecting",
+      "rank": 5,
+      "fitScore": 66,
+      "fitReason": "Builds a researched prospect list from your ideal-customer description and drafts an opener for each, sending nothing without approval. The research half of the job, done carefully."
+    },
+    {
+      "botSlug": "prospect-drafts",
+      "rank": 6,
+      "fitScore": 62,
+      "fitReason": "Leaves a daily stack of first-contact Gmail drafts with your pricing and signature. Simple and safe; it stops at the draft, so follow-up is still yours."
+    },
+    {
+      "botSlug": "outreach-agent",
+      "rank": 7,
+      "fitScore": 58,
+      "fitReason": "A warm-prospect queue with evidence for each name and a draft to start from, for founders who write their own outreach. Never sends, so it is preparation rather than an SDR."
+    }
+  ],
+  "publish": true
+}

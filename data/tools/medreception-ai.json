@@ -1,0 +1,62 @@
+{
+  "slug": "medreception-ai",
+  "name": "MedReception AI",
+  "vendor": "Medreception AI",
+  "url": "https://www.medreception.ai/",
+  "summary": "An AI receptionist for medical practices that answers, routes and books visits in the EMR, with optional after-hours and voicemail add-ons. Sold as a self-serve Studio plan or as managed plans.",
+  "pricing": {
+    "from": "$299/month",
+    "model": "flat",
+    "freeTrial": null,
+    "source": "https://www.medreception.ai/",
+    "quote": "Start from our medical templates, then set the voice, the workflows, the messages and the transfers yourself. No setup fee · Cancel any time $299 /month",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Vendor states HIPAA compliance, verified by Compliancy Group",
+      "quote": "MedReception AI is a Compliancy Group verified, HIPAA compliant AI medical receptionist designed for clinics, private practices, and healthcare organizations.",
+      "source": "https://www.medreception.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Books visits in the EMR and leaves a summary of each call",
+      "quote": "Your AI receptionist answers every one, books the visit in your EMR, and leaves your team a summary of each call.",
+      "source": "https://www.medreception.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "On the self-serve plan, EMR scheduling is a paid add-on",
+      "quote": "EMR scheduling Included and managed Add-on only: $1,500 one time + $99/mo",
+      "source": "https://www.medreception.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "After-hours coverage is a $99/month add-on on the entry managed plan",
+      "quote": "Annie AI ($99/month add-on) - After-hours, weekend, and holiday call handling",
+      "source": "https://www.medreception.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Keeps the clinic's existing number",
+      "quote": "You keep your existing clinic number. Incoming calls are routed through MedReception.ai's secure, HIPAA-grade telephony layer.",
+      "source": "https://www.medreception.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Managed plans, where the vendor builds and runs it, start at $495/month",
+      "quote": "Complex workflows Included based on plan You configure them Starting price $495/mo $299/mo",
+      "source": "https://www.medreception.ai/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "medical",
+      "quote": "AI Receptionist for Medical Practices, HIPAA compliant and verified by Compliancy Group. Answer calls, route smartly, support your team, and never lose a patient to voicemail again.",
+      "source": "https://www.medreception.ai/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

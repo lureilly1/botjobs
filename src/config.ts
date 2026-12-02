@@ -76,6 +76,8 @@ export const urls = {
   home: () => '/',
   jobs: () => '/jobs',
   job: (slug: string) => `/jobs/${slug}`,
+  /** An industry page under a job: /jobs/ai-receptionist/dental. */
+  jobSegment: (slug: string, segment: string) => `/jobs/${slug}/${segment}`,
   openJobs: () => '/jobs/open',
   bots: () => '/bots',
   bot: (slug: string) => `/bots/${slug}`,

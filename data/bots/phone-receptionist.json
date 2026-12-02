@@ -13,7 +13,7 @@
     "name": "grokbot.dev",
     "url": "https://grokbot.dev/marketplace/phone-receptionist/"
   },
-  "description": null,
+  "description": "Picks up calls to a phone number it is given and books meetings straight into Google Calendar. The number comes from a separate paid phone plan, priced in the listing, so it suits someone happy to set up and pay for that plan alongside the bot rather than expecting a finished phone system.",
   "official": {
     "title": "Phone Receptionist by Cole",
     "description": "A Grok Bot that answers your phone and books meetings on your Google Calendar — Agent Phone Plan $15 first month → $30/mo, with voice library or...",

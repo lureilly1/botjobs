@@ -1,0 +1,55 @@
+{
+  "slug": "aisdr",
+  "name": "AiSDR",
+  "vendor": "AiSDR Inc.",
+  "url": "https://aisdr.com/",
+  "summary": "An outbound AI SDR that builds prospect lists, researches each lead, runs email and LinkedIn sequences, answers routine replies and books meetings with prospects it judges qualified. Suits B2B teams that want outbound run for them on pay-per-prospect pricing.",
+  "pricing": {
+    "from": "$1.50 per prospect",
+    "model": "usage",
+    "freeTrial": null,
+    "source": "https://aisdr.com/pricing/",
+    "quote": "Transparent pricing tailored to your growth. $1.50 per person prospected. Everything included in one platform built for high-performance outbound. Pay as you go. Cancel anytime.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Sends email through Gmail or Outlook plus LinkedIn DMs and InMail",
+      "quote": "Email messages (via Gmail/Outlook) LinkedIn direct messages and InMail",
+      "source": "https://aisdr.com/pricing/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Prospects from its own lead database or your Sales Navigator, CSV, HubSpot or Salesforce lists",
+      "quote": "Start with a Sales Navigator list, upload a CSV, or use your HubSpot and Salesforce contacts.",
+      "source": "https://aisdr.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Handles objections and books a meeting only once a prospect is qualified",
+      "quote": "It handles common objections, answers FAQs, assesses interest, and recognizes rejections, only booking a meeting once a prospect is qualified and ready to talk to your sales team.",
+      "source": "https://aisdr.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Optional co-pilot mode lets you approve replies before they send",
+      "quote": "You can switch replies to co-pilot mode to approve them before they send.",
+      "source": "https://aisdr.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Bounce checks, lookalike sending domains and continuous warmup are included",
+      "quote": "Triple bounce checks, including catch-alls Email infrastructure with lookalike domains Continuous warmup and deliverability monitoring",
+      "source": "https://aisdr.com/pricing/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Two-way HubSpot and Salesforce sync; calendar booking via Calendly or HubSpot",
+      "quote": "Calendly & HubSpot calendar integration Cleaning out leads who unsubscribe Sync with active and static lists 2-way CRM data transfer",
+      "source": "https://aisdr.com/pricing/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [],
+  "affiliate": false
+}
