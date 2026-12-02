@@ -72,6 +72,12 @@ export interface Job {
   /** Industry pages under this job, e.g. /jobs/ai-receptionist/dental. */
   segments?: JobSegment[];
   publish: boolean;
+  /**
+   * YYYY-MM-DD the page first went live: the first commit on main with
+   * `publish: true`. Stored, not derived, because the build cannot see git —
+   * see scripts/backfill-job-dates.mjs. Absent until that script has run.
+   */
+  publishedAt?: string;
   /** Derived, never stored. See records.js — it must not drift from `bots`. */
   status: 'open' | 'filled';
 }
@@ -251,6 +257,30 @@ export function botsForJob(job: Job): Array<Bot & { mapping: BotMapping }> {
       const bot = botsBySlug.get(mapping.botSlug);
       return bot ? [{ ...bot, mapping }] : [];
     });
+}
+
+/**
+ * A job page's dates, for its WebPage markup and the "Updated" line under the
+ * H1 — one function so the two can never disagree.
+ *
+ * - `published`: the stored `publishedAt` (see backfill-job-dates.mjs).
+ * - `modified`: the newest `lastVerifiedAt` among the job's bots, which is the
+ *   last time the page's claims were re-checked. Floored at `published`, since
+ *   a page cannot have been updated before it existed: a job published today
+ *   whose bots were last checked last week was still last updated today.
+ *
+ * Either is undefined when the data has nothing to say. Neither ever comes
+ * from the clock — a build-time date would claim a freshness nobody checked.
+ */
+export function jobDates(job: Job): { published?: string; modified?: string } {
+  const published = job.publishedAt;
+  const checked = botsForJob(job)
+    .map((b) => b.lastVerifiedAt)
+    .filter((d): d is string => Boolean(d))
+    .sort()
+    .at(-1);
+  const modified = checked && published && checked < published ? published : checked;
+  return { published, modified };
 }
 
 /** Every published job this bot has been put forward for, best fit first. */

@@ -20,3 +20,6 @@ pnpm-debug.log*
 
 # macOS
 .DS_Store
+
+# run artefact of `pnpm check:consistency`; the baseline beside it is committed
+data/consistency-report.json

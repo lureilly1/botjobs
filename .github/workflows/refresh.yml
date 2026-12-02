@@ -29,6 +29,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Full history: the job-dates step below reads each job's first
+          # published commit, which a shallow checkout does not have.
+          fetch-depth: 0
 
       - uses: pnpm/action-setup@v4
 
@@ -50,6 +54,11 @@ jobs:
       # commit, so a bad afternoon at x.ai cannot empty the directory.
       - name: Verify against official listings
         run: pnpm verify ${{ inputs.force_verify && '--force' || '' }}
+
+      # A job merged since last week has no publishedAt yet, and its page omits
+      # datePublished until it does. Fills only missing dates, never rewrites.
+      - name: Date newly published jobs
+        run: node scripts/backfill-job-dates.mjs --write
 
       # The gate. If the refresh produced anything invalid, fail loudly and
       # commit nothing rather than pushing a broken dataset to main.

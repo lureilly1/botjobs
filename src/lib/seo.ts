@@ -1,5 +1,5 @@
 import { SITE, FRAMEWORK, urls } from '@/config';
-import type { Job, Bot } from '@/lib/data';
+import { jobDates, type Job, type Bot } from '@/lib/data';
 
 const abs = (path: string) => new URL(path, SITE.url).href;
 
@@ -47,11 +47,16 @@ export function websiteNode() {
 }
 
 export function jobPageNode(job: Job, botCount: number) {
+  // From the data, never the clock: see jobDates(). A missing date is omitted
+  // rather than filled in.
+  const { published, modified } = jobDates(job);
   return {
     '@type': 'WebPage',
     name: job.title,
     url: abs(urls.job(job.slug)),
     description: job.searchIntent,
+    ...(published ? { datePublished: published } : {}),
+    ...(modified ? { dateModified: modified } : {}),
     // The intro is the original editorial that justifies the page existing, so
     // it is what we declare as the primary content.
     primaryImageOfPage: undefined,

@@ -25,6 +25,8 @@
     "describe": "node --env-file-if-exists=.env scripts/describe-bots.mjs",
     "map": "node --env-file-if-exists=.env scripts/map-jobs.mjs",
     "check:seo": "node scripts/check-seo.mjs",
+    "check:consistency": "node --experimental-strip-types --disable-warning=ExperimentalWarning --env-file-if-exists=.env scripts/check-listing-consistency.ts",
+    "dates:jobs": "node scripts/backfill-job-dates.mjs",
     "og": "node scripts/generate-og.mjs",
     "integrations": "node --env-file-if-exists=.env scripts/detect-integrations.mjs",
     "stats": "node scripts/stats.mjs",

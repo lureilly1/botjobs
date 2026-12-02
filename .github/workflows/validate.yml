@@ -33,6 +33,16 @@ jobs:
       - name: Validate records
         run: pnpm validate
 
+      # Summary and creator quote describing different bots, which is what a
+      # share link repointed at another bot looks like. Keyword-only here (no
+      # API key in CI); accepted cases live in data/consistency-baseline.json.
+      # Blocks pull requests. On main it reports without failing: the weekly
+      # refresh commits straight to main, and a creator repointing a link should
+      # not hold every deploy hostage until someone reviews it.
+      - name: Listing consistency
+        run: pnpm check:consistency --ci
+        continue-on-error: ${{ github.event_name != 'pull_request' }}
+
       - name: Typecheck
         run: pnpm check
 
