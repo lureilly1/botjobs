@@ -3,7 +3,7 @@
     {
       "botId": "chief-of-staff-avid",
       "fingerprint": "317b6d3e4838",
-      "note": "NOT FIXED, awaiting a decision. The share link (x.ai/bot/d8OshqLZvtcKDcNluPuyo) served 'Chief of Staff by Avid' until the 2026-09-28 check and has served 'DOGE (Department of Grok Efficiency) by Avid', a bot-auditing bot, since the 2026-10-12 refresh. bot.store and grokbot.dev still list the chief-of-staff version. The 'Add to Grok' button on /jobs/ai-chief-of-staff installs DOGE. DOGE already has its own record (doge-department-of-grok-efficiency)."
+      "note": "Removed from /jobs/ai-chief-of-staff on 2026-12-02. The share link (x.ai/bot/d8OshqLZvtcKDcNluPuyo) served 'Chief of Staff by Avid' until the 2026-09-28 check and has served 'DOGE (Department of Grok Efficiency) by Avid' since the 2026-10-12 refresh; DOGE has its own record (doge-department-of-grok-efficiency). Re-add only with a live chief-of-staff share link."
     },
     {
       "botId": "grok-bot-coach",
@@ -23,7 +23,7 @@
     {
       "botId": "travel-guru",
       "fingerprint": "9861a2c9ebc8",
-      "note": "On /jobs/travel-planning. Share link now serves a different bot: the official x.ai title changed on the 2026-09-28 refresh from the one the summary was written against. Accepted to start CI green, not because it is fine; needs a decision (drop from jobs, or re-describe). Was 'Travel Guru by DJ', now 'Edna by DJ', a wardrobe bot."
+      "note": "Removed from /jobs/travel-planning on 2026-12-02. The share link's official title changed on the 2026-09-28 refresh from 'Travel Guru by DJ' to 'Edna by DJ', a wardrobe bot. Re-add only with a live travel share link."
     },
     {
       "botId": "fantasy-football",
