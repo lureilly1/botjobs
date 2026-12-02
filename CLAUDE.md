@@ -70,7 +70,12 @@ Full numbers and sources: [`docs/seo-research-2026-12.md`](docs/seo-research-202
 - **Next, not yet done:**
   - Comparison pages ("grok bot vs claude" 720/mo, "grok bot alternatives" 390, "grok bot
     vs muse" 1,300, all KD 0–1). They need verified product facts, so source them.
-  - Second-framework sections on job pages (Claude skills, n8n templates) as a hedge.
+  - Cross-platform job pages: list the dedicated tools for each job beside the Grok Bots.
+    The `searchTerm` queries ("ai code review", "ai travel planner") return SaaS tool
+    round-ups, so Grok-only pages are an intent mismatch for them. This is also the
+    affiliate inventory in [`docs/monetisation-plan.md`](docs/monetisation-plan.md).
+    Which searches, in what order, and the tools record type:
+    [`docs/high-value-content-plan.md`](docs/high-value-content-plan.md).
   - Descriptions for the ~1,900 undescribed bots, so more of them can be placed on jobs.
 - **Suggested kill criterion** (proposed in December 2026, not yet agreed): if non-brand
   impressions are not clearly growing 8–10 weeks after these changes ship, stop or pivot.
