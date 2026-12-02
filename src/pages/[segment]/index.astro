@@ -16,10 +16,15 @@ import { breadcrumbs, collectionNode } from '@/lib/seo';
  * framework-specific, and the only one that targets framework-shaped queries
  * ("grok bot use cases", "best grok bots").
  *
+ * The title tag names the framework queries that are actually searched (US,
+ * December 2026): "grok bot templates" 590/mo, "grok bot use cases" 320, and
+ * "grok bot ideas". Their results are blog posts, YouTube and Reddit, with no
+ * directory in the top 10, while x.ai/bot/marketplace already owns
+ * "grok bot marketplace" and "grok bot directory".
+ *
  * Everything else is job-first and carries no framework name, which is what
- * makes this page survivable: x.ai already ranks #1 for "grok bot use cases"
- * with their own page, and if xAI ships an official directory this page is what
- * dies. The job pages do not, because a vendor will never catalogue its
+ * makes this page survivable: if xAI's marketplace grows into a full directory
+ * this page is what dies. The job pages do not, because a vendor will never catalogue its
  * competitors' agents.
  *
  * So it is a filtered view over the job board rather than a second board. Every
@@ -44,8 +49,8 @@ const asOf = new Date().toLocaleDateString('en-GB', { month: 'long', year: 'nume
 ---
 
 <Base
-  title={`${FRAMEWORK}: what people actually use it for`}
-  description={`${bots.length} ${FRAMEWORK}s on file across ${filled.length} jobs, each checked against its official x.ai listing — and ${open.length} jobs nobody has built one for yet.`}
+  title={`${FRAMEWORK} use cases, ideas and templates by job`}
+  description={`What people actually use ${FRAMEWORK} for: ${filled.length} jobs and the templates put forward for each, checked against their official x.ai listings — and ${open.length} jobs nobody has built one for yet.`}
   canonical={urls.framework()}
 >
   <JsonLd

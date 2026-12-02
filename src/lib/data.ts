@@ -39,6 +39,14 @@ export interface Job {
    * Absent on jobs that have not been renamed yet.
    */
   taskTitle?: string;
+  /**
+   * The phrase people actually type for this job, when it differs from the
+   * title and has measured search volume, e.g. "AI code review" (1,300/mo US)
+   * where the title is "Code Review" (≈0). Filled job pages use it in the title
+   * tag, the H1 and the description; the URL, breadcrumb and title stay as they
+   * are. Set from DataForSEO data, not by feel — see CLAUDE.md for the numbers.
+   */
+  searchTerm?: string;
   category: string;
   searchIntent: string;
   intro: string;
@@ -201,8 +209,14 @@ export function jobsForBot(botSlug: string): Array<{ job: Job; mapping: BotMappi
    it when pages have more to say, not to grow the number.
    =========================================================================== */
 
-/** Set above the maximum (3) so no bot page indexes yet. Lower to widen. */
-const MIN_JOBS_FOR_BOT_INDEX = 99;
+/**
+ * A described, live bot placed on at least one job indexes (113 pages in
+ * December 2026). It was 99, so no bot page indexed. After three months of that
+ * the site had no non-brand search traffic, while every directory in this space
+ * that does earn traffic earns it from individual listing pages. Raise it again
+ * if Search Console reports these pages as thin or "crawled, not indexed".
+ */
+const MIN_JOBS_FOR_BOT_INDEX = 1;
 
 export function isBotIndexable(bot: Bot): boolean {
   if (bot.linkStatus === 'dead' || !bot.description) return false;

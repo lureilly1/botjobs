@@ -44,11 +44,18 @@ const label = categoryLabel(job.category);
  * The framework does still appear on the page: the candidates section below is
  * headed as Grok Bot candidates, which is exactly where a second framework
  * would slot in later without any of this needing to change.
+ *
+ * Where people search a different phrase for the role ("AI code review", not
+ * "Code Review"), a filled job carries it as `searchTerm` and the title tag, H1
+ * and description use that instead. Open jobs keep the title: their pages say
+ * nothing exists, which is not what someone searching the phrase wants.
  */
-const title = isOpen ? `${job.title}: no bot does this yet` : `Best ${job.title} bots`;
+const heading = (!isOpen && job.searchTerm) || job.title;
+const count = `${bots.length} ${bots.length === 1 ? 'candidate' : 'candidates'}`;
+const title = isOpen ? `${job.title}: no bot does this yet` : `${heading} bots: ${count}, ranked`;
 const description = isOpen
   ? `Nobody has built a bot for ${job.title.toLowerCase()} worth recommending yet. Here is what the job involves and what one would need to do.`
-  : `${bots.length} ${bots.length === 1 ? 'candidate' : 'candidates'} for ${job.title.toLowerCase()}, ranked, with the sources and evidence behind each.`;
+  : `${count} for ${job.searchTerm ?? job.title.toLowerCase()}, ranked, with the sources and evidence behind each.`;
 ---
 
 <Base
@@ -91,7 +98,7 @@ const description = isOpen
     </div>
 
     <h1 class="mt-3 text-[2rem] leading-[1.05] sm:text-[2.6rem]">
-      {isOpen ? job.title : <>Best <span class="marker">{job.title}</span> bots</>}
+      {isOpen ? job.title : <>Best <span class="marker">{heading}</span> bots</>}
     </h1>
 
     <p class="text-muted-foreground mt-3 font-mono text-sm">{job.searchIntent}</p>
