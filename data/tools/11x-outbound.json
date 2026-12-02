@@ -1,0 +1,55 @@
+{
+  "slug": "11x-outbound",
+  "name": "11x Outbound",
+  "vendor": "11x AI Inc.",
+  "url": "https://www.11x.ai/alice",
+  "summary": "11x's outbound agent researches accounts and contacts, writes one-to-one email and social messages, sequences them with rep-led calls, and works the replies. Aimed at larger revenue teams buying through a demo.",
+  "pricing": {
+    "from": null,
+    "model": "contact-sales",
+    "freeTrial": null,
+    "source": "https://www.11x.ai/alice",
+    "quote": "One call with our team. See how 11x converts inbound demand, expands accounts, and generates outbound pipeline for the world’s largest companies. Book a Live Demo",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Uses your CRM leads or its own database of 400M contacts",
+      "quote": "Bring your own leads from your CRM or use our database of 400M contacts.",
+      "source": "https://www.11x.ai/alice",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Sequences email, social and rep-led calls; reps make the calls",
+      "quote": "Every message is written for that one contact, then sequenced across email, social and rep-led calls.",
+      "source": "https://www.11x.ai/alice",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Answers replies and objections, escalating sensitive conversations to your team",
+      "quote": "Agents interpret replies, answer questions, handle common objections, and escalate sensitive conversations to your team.",
+      "source": "https://www.11x.ai/alice",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Two-way CRM integration that logs every activity and outcome",
+      "quote": "Every activity and outcome synced back to your CRM, so it remains your source of truth.",
+      "source": "https://www.11x.ai/alice",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Sending domains and reputation are managed in-house",
+      "quote": "Keep domains and sending reputation managed in-house to protect inbox placement as outreach grows.",
+      "source": "https://www.11x.ai/alice",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Honours unsubscribes immediately and flags them in the CRM",
+      "quote": "Honor unsubscribe requests immediately. Remove prospects from active sequences and flag their preferences in your CRM.",
+      "source": "https://www.11x.ai/alice",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [],
+  "affiliate": false
+}

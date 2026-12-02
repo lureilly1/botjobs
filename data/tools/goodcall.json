@@ -1,0 +1,68 @@
+{
+  "slug": "goodcall",
+  "name": "Goodcall",
+  "vendor": "Goodcall",
+  "url": "https://www.goodcall.com/",
+  "summary": "An AI answering service set up by describing what you want to an assistant. It qualifies callers, books into a calendar, sends leads by text and email, and transfers or takes messages. Billed per unique caller rather than per minute.",
+  "pricing": {
+    "from": "$79/month",
+    "model": "usage",
+    "freeTrial": null,
+    "source": "https://www.goodcall.com/pricing",
+    "quote": "For a solo operator who misses calls while on the job. Base AI usage, about 100 test runs $79 a month",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Billed per unique caller a month, not per minute",
+      "quote": "AI phone answering, priced by the customers your phone agent helps each month, not by how long calls run.",
+      "source": "https://www.goodcall.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Extra callers bill at the plan rate, e.g. 79 cents on Starter",
+      "quote": "Extra customers bill at your plan's own rate: 79¢ on Starter, 26¢ on Growth, 15¢ on Scale.",
+      "source": "https://www.goodcall.com/pricing",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Vendor states SOC 2 and HIPAA compliance",
+      "quote": "SOC 2 compliant HIPAA compliant Security and compliance details in our Trust Center.",
+      "source": "https://www.goodcall.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Sends call notes and next steps to HighLevel or your own system",
+      "quote": "Updates the record Adds what they asked for, the notes and the next step to HighLevel or your own system.",
+      "source": "https://www.goodcall.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Works by call forwarding, including when your line is busy or unanswered",
+      "quote": "Set up call forwarding with your phone provider and calls reach your agent only when your line is busy or unanswered, or every time if you prefer.",
+      "source": "https://www.goodcall.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Tells callers they are speaking with an AI assistant",
+      "quote": "Callers are told they're speaking with an AI assistant, and they get an answer right away, 24/7, instead of voicemail.",
+      "source": "https://www.goodcall.com/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "dental",
+      "quote": "Goodcall provides an AI-powered dental answering service designed to automate patient communication, appointment scheduling, emergency routing, and after-hours support",
+      "source": "https://www.goodcall.com/answering-services/dental",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "industry": "medical",
+      "quote": "Goodcall is a HIPAA compliant AI answering service for doctors handling patient calls 24/7 using conversational AI trained for healthcare workflows.",
+      "source": "https://www.goodcall.com/answering-services/medical-offices",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

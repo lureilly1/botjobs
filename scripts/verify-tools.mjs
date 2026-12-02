@@ -19,7 +19,10 @@
  *
  * Needs DATAFORSEO_LOGIN and DATAFORSEO_PASSWORD. In a Claude Code cloud
  * session the proxy injects the real credential, so any placeholder works:
- *   DATAFORSEO_LOGIN=proxy DATAFORSEO_PASSWORD=injected node scripts/verify-tools.mjs
+ *   NODE_USE_ENV_PROXY=1 DATAFORSEO_LOGIN=proxy DATAFORSEO_PASSWORD=injected node scripts/verify-tools.mjs
+ *
+ * NODE_USE_ENV_PROXY=1 makes Node's built-in fetch use the sandbox proxy; without it
+ * every fetch fails as "fetch failed", which reads as every page being unreachable.
  */
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';

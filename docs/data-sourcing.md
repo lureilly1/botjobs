@@ -87,7 +87,9 @@ products. The validator rejects `rating`, `score`, `stars` and `reviewCount` key
   features do. Not yet in CI. Adding it to `refresh.yml` needs `DATAFORSEO_LOGIN` and
   `DATAFORSEO_PASSWORD` as repository secrets. In a Claude Code cloud session the proxy
   injects the credential, so placeholders work:
-  `DATAFORSEO_LOGIN=proxy DATAFORSEO_PASSWORD=injected pnpm verify:tools`.
+  `NODE_USE_ENV_PROXY=1 DATAFORSEO_LOGIN=proxy DATAFORSEO_PASSWORD=injected pnpm verify:tools`
+  (the first variable makes Node's `fetch` use the proxy; without it every page reports
+  as unreachable).
 - **Corrections from vendors:** they come through `/report` like bot removals. Fix the
   record, with a new quote and source, within 48 hours.
 

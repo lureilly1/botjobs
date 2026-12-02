@@ -1,0 +1,55 @@
+{
+  "slug": "ringcentral-ai-receptionist",
+  "name": "AI Receptionist (AIR)",
+  "vendor": "RingCentral",
+  "url": "https://www.ringcentral.com/ai-receptionist",
+  "summary": "A voice and text receptionist from a phone-system vendor. It answers on your existing number, books into common calendars, logs leads to a CRM and hands calls to staff with a summary. Sold standalone or as an add-on to RingCentral phone plans.",
+  "pricing": {
+    "from": "$39/month",
+    "model": "flat",
+    "freeTrial": true,
+    "source": "https://www.ringcentral.com/ai-receptionist",
+    "quote": "You can start with a trial, and at $100 to $200 per missed call, a $39 to $49 monthly license pays for itself with the first recovered call.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Can sit in front of a third-party phone system via call forwarding or SIP",
+      "quote": "Or, add it to a phone system like Avaya, Mitel, or Microsoft Teams with call forwarding or SIP and keep your numbers.",
+      "source": "https://www.ringcentral.com/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Books and reschedules via Calendly, Google and Outlook calendars",
+      "quote": "It supports both in-person and virtual appointments, syncs with Calendly, Google, and Outlook calendars",
+      "source": "https://www.ringcentral.com/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Logs leads to Salesforce, HubSpot and Zoho",
+      "quote": "update CRM systems like Salesforce, HubSpot, and Zoho, integrate with your calendars to schedule appointments, and send confirmation texts",
+      "source": "https://www.ringcentral.com/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Routes calls by name, department, location or keyword, passing a call summary",
+      "quote": "Calls can be routed by names, departments, locations, keywords, or conversation context.",
+      "source": "https://www.ringcentral.com/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Supports 10+ languages and switches mid-call",
+      "quote": "AI Receptionist supports 10+ languages, including English, Spanish, French, Italian, German, Portuguese, with more coming soon, and can switch languages mid-conversation.",
+      "source": "https://www.ringcentral.com/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Vendor states support for HIPAA and SOC 2 Type 2 requirements",
+      "quote": "Yes. AI Receptionist supports HIPAA and SOC 2 Type 2 requirements, which makes it a fit for healthcare, legal, and financial services.",
+      "source": "https://www.ringcentral.com/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [],
+  "affiliate": false
+}

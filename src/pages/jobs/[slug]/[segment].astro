@@ -5,6 +5,7 @@ import JsonLd from '@/components/JsonLd.astro';
 import { FRAMEWORK, urls } from '@/config';
 import { getJob, botsForJob, categoryLabel, toolsFor, industryLabel } from '@/lib/data';
 import { breadcrumbs, collectionNode } from '@/lib/seo';
+import { midSentence } from '@/lib/utils';
 
 /*
  * AN INDUSTRY PAGE: /jobs/ai-receptionist/dental.
@@ -31,7 +32,7 @@ const others = (job.segments ?? []).filter((s) => s.slug !== segment.slug);
 const path = urls.jobSegment(job.slug, segment.slug);
 
 const title = `Best ${segment.searchTerm}: ${tools.length} tools compared`;
-const description = `${tools.length} ${job.title.toLowerCase()} tools whose vendors build for ${industryLabel(segment.industry).toLowerCase()}, with prices and features taken from each vendor's own site.`;
+const description = `${tools.length} ${midSentence(job.title)} tools whose vendors build for ${industryLabel(segment.industry).toLowerCase()}, with prices and features taken from each vendor's own site.`;
 ---
 
 <Base title={title} description={description} canonical={path}>
@@ -70,9 +71,9 @@ const description = `${tools.length} ${job.title.toLowerCase()} tools whose vend
     <ToolsSection tools={tools} heading={segment.searchTerm} />
 
     <section class="border-border mt-12 rounded-lg border border-dashed p-5">
-      <h2 class="text-lg">Not tied to {industryLabel(segment.industry).toLowerCase()}?</h2>
+      <h2 class="text-lg">{job.title} tools for any business</h2>
       <p class="prose-editorial mt-1.5 text-sm">
-        The <a href={urls.job(job.slug)} class="underline underline-offset-2">{job.title.toLowerCase()} page</a>{' '}
+        The <a href={urls.job(job.slug)} class="underline underline-offset-2">{midSentence(job.title)} page</a>{' '}
         compares every tool we list for the job
         {bots.length > 0 && <>, and the {bots.length} {FRAMEWORK} {bots.length === 1 ? 'template' : 'templates'} people have shared for it</>}.
       </p>

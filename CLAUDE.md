@@ -44,6 +44,14 @@ Every one of these has a long comment at its definition explaining why. Read it 
   in-sitemap never disagree.
 - **Open jobs** (no bots) must have a hand-written intro (`introCurated: true`) plus
   `openReason` and `wouldNeed`. A filled job's intro must not claim that nothing exists.
+- **Tools** (`data/tools/`, `validateTool`): dedicated products listed beside the bots.
+  Every fact carries the vendor's own words (`quote`), its page (`source`) and
+  `checkedAt`. Never take a fact from a round-up or review site, never add ratings, and
+  never let `affiliate` change rank. The pipeline is in
+  [`docs/data-sourcing.md`](docs/data-sourcing.md). Re-check quotes with
+  `NODE_USE_ENV_PROXY=1 DATAFORSEO_LOGIN=proxy DATAFORSEO_PASSWORD=injected pnpm verify:tools`.
+- **Industry pages** (`segments` on a job, `/jobs/<job>/<industry>`) need their own
+  intro and at least 3 tools whose vendors market to that industry, quoted.
 - **Job titles are role nouns.** An optional `searchTerm` carries the phrase people
   actually search ("AI code review") and is used in the title tag, H1 and description of
   filled jobs. Set it only from measured volume, not by guess.

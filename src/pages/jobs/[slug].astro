@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button';
 import { FRAMEWORK, urls, REPO } from '@/config';
 import { getJob, getJobs, botsForJob, categoryLabel, toolsFor } from '@/lib/data';
+import { midSentence } from '@/lib/utils';
 import JsonLd from '@/components/JsonLd.astro';
 import PostJobDialog from '@/components/PostJobDialog.astro';
 import SubmittedNotice from '@/components/SubmittedNotice.astro';
@@ -54,7 +55,7 @@ const label = categoryLabel(job.category);
  */
 const heading = (!isOpen && job.searchTerm) || job.title;
 const count = `${bots.length} ${bots.length === 1 ? 'candidate' : 'candidates'}`;
-const term = job.searchTerm ?? job.title.toLowerCase();
+const term = job.searchTerm ?? midSentence(job.title);
 
 /*
  * A job with dedicated tools is a buying comparison, and is titled as one —
@@ -69,7 +70,7 @@ const title = isOpen
     ? `Best ${heading}: ${plural(tools.length, 'tool', 'tools')} and ${plural(bots.length, 'bot', 'bots')} compared`
     : `${heading} bots: ${count}, ranked`;
 const description = isOpen
-  ? `Nobody has built a bot for ${job.title.toLowerCase()} worth recommending yet. Here is what the job involves and what one would need to do.`
+  ? `Nobody has built a bot for ${midSentence(job.title)} worth recommending yet. Here is what the job involves and what one would need to do.`
   : hasTools
     ? `${plural(tools.length, 'dedicated tool', 'dedicated tools')} and ${plural(bots.length, `${FRAMEWORK} template`, `${FRAMEWORK} templates`)} for ${term}, with prices and features taken from each vendor's own site.`
     : `${count} for ${term}, ranked, with the sources and evidence behind each.`;

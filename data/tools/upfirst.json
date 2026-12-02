@@ -1,0 +1,56 @@
+{
+  "slug": "upfirst",
+  "name": "Upfirst",
+  "vendor": "Upfirst, Inc.",
+  "url": "https://upfirst.ai/solutions/ai-receptionist",
+  "summary": "An AI answering service for small businesses that takes messages, books on common calendars and does warm transfers. Billed by number of calls, with a two-week free trial.",
+  "pricing": {
+    "from": "$24.95/month",
+    "model": "per-call",
+    "freeTrial": true,
+    "source": "https://upfirst.ai/",
+    "quote": "Plans start at $24.95 a month for 30 calls. Annual plans are 20% off, and we offer custom plans if you get more than 600 calls a month. You can try Upfirst free for two weeks.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Books on Google Calendar, Outlook, Clio, Acuity and Calendly",
+      "quote": "It views your calendar, suggests times, and books directly on the call. Works with Google Calendar, Outlook, Clio, Acuity, and Calendly, with caller details added to every event.",
+      "source": "https://upfirst.ai/solutions/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Warm transfer that briefs you on the caller before you accept",
+      "quote": "When a caller needs a person, it does a live transfer and tells you who is calling and why before you pick up.",
+      "source": "https://upfirst.ai/solutions/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Answers in English, Spanish and 35+ other languages on one line",
+      "quote": "Upfirst handles English, Spanish, and 35+ other languages on the same line.",
+      "source": "https://upfirst.ai/solutions/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Charges per call, not per minute, and does not bill spam calls",
+      "quote": "Upfirst charges by the number of calls, not by the minute. Our AI detects spam, and we never charge for spam",
+      "source": "https://upfirst.ai/solutions/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Connects to other tools through Zapier or custom API actions",
+      "quote": "Send call data to your CRM and other tools through Zapier, or use custom actions to connect any system with an API.",
+      "source": "https://upfirst.ai/solutions/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "dental",
+      "quote": "Our dental office answering service alleviates the administrative work so you can keep growing your practice and promote healthier teeth.",
+      "source": "https://upfirst.ai/industries/dental",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

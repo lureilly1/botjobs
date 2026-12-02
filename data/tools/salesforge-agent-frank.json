@@ -1,0 +1,55 @@
+{
+  "slug": "salesforge-agent-frank",
+  "name": "Agent Frank",
+  "vendor": "Salesforge",
+  "url": "https://www.salesforge.ai/agent-frank",
+  "summary": "Salesforge's AI SDR finds prospects, researches them, writes and sends email and LinkedIn outreach, follows up and books meetings, in autopilot or co-pilot mode. Suits B2B teams selling mid-size deals to SMB and mid-market buyers.",
+  "pricing": {
+    "from": "$0.25 per contact",
+    "model": "usage",
+    "freeTrial": null,
+    "source": "https://www.salesforge.ai/pricing",
+    "quote": "Hire Agent Frank Learn more 2,000+ Contacts/Mo = $0.25 Per Contact 24/7 Automated Prospecting Auto-Pilot & Co-Pilot Modes",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Covers prospecting, emails, follow-ups and meeting booking",
+      "quote": "Agent Frank covers everything from finding prospects, crafting emails and following up, right up to booking meetings.",
+      "source": "https://www.salesforge.ai/agent-frank",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Runs in autopilot or co-pilot mode, in 20+ languages",
+      "quote": "24/7 Automated Prospecting Auto-Pilot & Co-Pilot Modes Fully Customizable Agent Available in 20+ Languages",
+      "source": "https://www.salesforge.ai/agent-frank",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Works your uploaded contacts or prospects continuously against your ICP",
+      "quote": "you can upload your own contacts for Agent Frank to process and/or set up continuous prospecting, where Agent Frank will constantly look for new leads based on your ICP.",
+      "source": "https://www.salesforge.ai/agent-frank",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Sends from unlimited mailboxes and LinkedIn senders",
+      "quote": "Launch outreach with unlimited mailboxes & LinkedIn senders or let our AI SDR, Agent Frank, handle that for you.",
+      "source": "https://www.salesforge.ai/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "New email infrastructure needs a two-week warm-up before sending",
+      "quote": "To maximize deliverability and ensure Agent Frank’s messages end up in your prospects’ mailboxes, after setting up, you will need to wait 2 weeks for your email infrastructure to",
+      "source": "https://www.salesforge.ai/agent-frank",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Only available after a demo with the vendor",
+      "quote": "Agent Frank is only available after a demo with our team to help you understand how it works",
+      "source": "https://www.salesforge.ai/agent-frank",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [],
+  "affiliate": false
+}

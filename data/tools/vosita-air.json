@@ -1,0 +1,56 @@
+{
+  "slug": "vosita-air",
+  "name": "Vosita AIR (Vosita Front Desk)",
+  "vendor": "Vosita Healthcare Inc.",
+  "url": "https://go.vosita.com/ai-medical-receptionist",
+  "summary": "An AI voice receptionist built for medical practices. It books and changes appointments through Vosita scheduling or supported practice systems, answers routine questions and transfers or takes messages. Priced by provider count and minutes.",
+  "pricing": {
+    "from": "$299/month",
+    "model": "flat",
+    "freeTrial": null,
+    "source": "https://go.vosita.com/ai-medical-receptionist",
+    "quote": "AIR Solo — $299/month: 1 provider, 1 location, 1 phone number, and 500 AIR minutes.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Works with Vosita scheduling and supported integrations including athenahealth, CGM MEDISOFT and Lytec",
+      "quote": "Vosita AIR works with Vosita native scheduling and supported integrations, including athenahealth, CGM MEDISOFT, and Lytec workflows.",
+      "source": "https://go.vosita.com/ai-medical-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Transfers or takes a message when a caller needs a person",
+      "quote": "When a request needs a person, AIR can transfer the call or take a message for staff follow-up according to practice preferences.",
+      "source": "https://go.vosita.com/ai-medical-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Extra minutes cost $0.39 each; setup and integration fees may apply",
+      "quote": "Additional AIR minutes are $0.39/minute. Each listed plan includes a shared minute pool and a Vosita Premium subscription.",
+      "source": "https://go.vosita.com/ai-medical-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Vendor states it is not for clinical judgment or emergency response",
+      "quote": "AIR supports administrative access; it is not a substitute for clinical judgment, medical advice, or emergency response.",
+      "source": "https://go.vosita.com/ai-medical-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Has a “Request BAA” link on its site",
+      "quote": "Privacy Policy About Us Request BAA Terms & Conditions",
+      "source": "https://go.vosita.com/ai-medical-receptionist",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "medical",
+      "quote": "Introducing Vosita Front Desk, powered by Vosita AIR, our AI medical receptionist built specifically for healthcare practices.",
+      "source": "https://go.vosita.com/ai-medical-receptionist",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

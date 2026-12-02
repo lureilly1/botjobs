@@ -1,0 +1,55 @@
+{
+  "slug": "salesgear-ai-sdr",
+  "name": "Salesgear AI SDR",
+  "vendor": "Salesgear",
+  "url": "https://www.salesgear.io/ai-sdr",
+  "summary": "Salesgear's AI SDR researches each account across many sources, finds the decision maker, drafts openers and call scripts, and sends over email and calls, logging everything to the CRM while you keep approvals. Suits small teams that want research-led outbound in one per-seat tool.",
+  "pricing": {
+    "from": "$99 a seat",
+    "model": "per-seat",
+    "freeTrial": null,
+    "source": "https://www.salesgear.io/ai-sdr",
+    "quote": "A data tool, a sequencer, a research tool, and a dialer add up to a stack you stitch together and pay for four times. Your AI SDR is all of it in one place at $99 a seat.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Researches each account across 100+ sources and surfaces the decision maker",
+      "quote": "Reads each account across 100+ sources and surfaces the real decision maker for you.",
+      "source": "https://www.salesgear.io/ai-sdr",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Sends over email and calls; LinkedIn is a manual channel",
+      "quote": "Goes out over email and calls, with LinkedIn as a manual channel when you want it.",
+      "source": "https://www.salesgear.io/ai-sdr",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "You keep control of approvals and edits",
+      "quote": "You stay in control of approvals and edits, and spend your hours on conversations instead of tab-hopping.",
+      "source": "https://www.salesgear.io/ai-sdr",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Checks domain health and auto-pauses on bounces",
+      "quote": "Salesgear also checks domain health and auto-pauses on bounces to keep your sends landing.",
+      "source": "https://www.salesgear.io/ai-sdr",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Logs every email, call and reply to the CRM record",
+      "quote": "Every email, call, and reply posts to the right record automatically.",
+      "source": "https://www.salesgear.io/ai-sdr",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Claims 800M+ owned contacts with mobile direct dials",
+      "quote": "mobile direct-dial accuracy across 800M+ owned contacts",
+      "source": "https://www.salesgear.io/ai-sdr",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [],
+  "affiliate": false
+}

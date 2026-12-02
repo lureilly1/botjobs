@@ -1,0 +1,56 @@
+{
+  "slug": "smith-ai-receptionist",
+  "name": "AI Receptionist",
+  "vendor": "Smith.ai",
+  "url": "https://smith.ai/pricing/ai-receptionist",
+  "summary": "An AI phone receptionist that qualifies callers and routes or books them, with the option to pass a call to Smith.ai's own live agents. Priced per call, with a small free tier.",
+  "pricing": {
+    "from": "Free for 25 calls",
+    "model": "per-call",
+    "freeTrial": null,
+    "source": "https://smith.ai/pricing/ai-receptionist",
+    "quote": "Try it and trust it first. 25 calls/month $0.00/call Quality Studio — test before going live Lead qualification & call routing Native integrations (Clio, Zapier & more) Free forever: $0/mo",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Complex calls can be transferred to a live North America-based receptionist",
+      "quote": "With our AI Receptionist, your calls are always handled by our AI first, but if something complex comes up, the call can be transferred to a live North America-based receptionist",
+      "source": "https://smith.ai/pricing/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Free plan covers 25 calls a month with call handling, recording and summaries",
+      "quote": "Free forever: $0/mo 24/7 call handling Recording, transcription & summaries Start free",
+      "source": "https://smith.ai/pricing/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Pro plan: 75 calls a month at $2.00 a call, from $150 a month",
+      "quote": "Live phone, email & chat support 75 calls/month $2.00/call (~2–3 calls/day) $/month: $150",
+      "source": "https://smith.ai/pricing/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Native integrations include Clio and Zapier",
+      "quote": "Lead qualification & call routing Native integrations (Clio, Zapier & more)",
+      "source": "https://smith.ai/pricing/ai-receptionist",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Books consultations live on the call and writes intake into your CRM",
+      "quote": "Smith.ai answers every call, qualifies every lead, books the consultation live on the call, and captures the details your team needs directly into your CRM.",
+      "source": "https://smith.ai/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "legal",
+      "quote": "Data report 25M+ calls handled over 11+ years 5,000+ law firms trust Smith.ai 500+ North American live agents, trained on legal intake",
+      "source": "https://smith.ai/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

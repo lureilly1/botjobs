@@ -1,0 +1,56 @@
+{
+  "slug": "frontdesk-ai-receptionist",
+  "name": "Frontdesk",
+  "vendor": "AI Front Desk, Inc.",
+  "url": "https://www.myaifrontdesk.com/",
+  "summary": "An AI phone receptionist bundled with web chat, SMS, a CRM and follow-up automations. It builds itself from your website, answers on a forwarded number, books appointments and texts confirmations.",
+  "pricing": {
+    "from": "$79/month",
+    "model": "flat",
+    "freeTrial": true,
+    "source": "https://www.myaifrontdesk.com/pricing",
+    "quote": "Answering phone calls starts at $99/mo on Business-in-a-Box, or $79/mo billed annually, and that includes 200 voice minutes plus the full Frontdesk AI workforce",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Set-up starts from your website; you keep your number by forwarding it",
+      "quote": "1. Enter your website and Frontdesk builds your AI receptionist from it. 2. Forward your existing business number. Customers dial the same number as always.",
+      "source": "https://www.myaifrontdesk.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Checks availability, books during the call and texts a confirmation",
+      "quote": "It checks real availability, books the slot, and texts a confirmation, so the appointment is set before the call ends.",
+      "source": "https://www.myaifrontdesk.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Transfers urgent calls or alerts staff with the transcript",
+      "quote": "It asks your qualifying questions, then transfers urgent calls to the right person or sends a real-time alert with the full transcript.",
+      "source": "https://www.myaifrontdesk.com/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Use beyond the plan is billed in credits; voice costs 25 credits a minute",
+      "quote": "Overage credits available at $0.01/credit · Voice 25 credits/min · SMS 4 credits/msg · Chatbot 5 credits/conversation",
+      "source": "https://www.myaifrontdesk.com/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [
+    {
+      "industry": "dental",
+      "quote": "Frontdesk's AI phone receptionist answers every inbound call, qualifies leads, and books appointments 24/7 for small and mid-sized businesses. In today's dental practices, AI receptionists are becoming essential tools",
+      "source": "https://www.myaifrontdesk.com/features/ai-receptionist-for-dental-offices",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "industry": "medical",
+      "quote": "Every workforce starts with an AI receptionist, the voice agent that answers every call 24/7. Property Managers Real Estate Agents Dental Practices Law Firms HVAC Companies Plumbing Companies Salons & Spas Medical Practices",
+      "source": "https://www.myaifrontdesk.com/",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "affiliate": false
+}

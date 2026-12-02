@@ -1,0 +1,55 @@
+{
+  "slug": "valley",
+  "name": "Valley",
+  "vendor": "Valley",
+  "url": "https://www.joinvalley.co/",
+  "summary": "A LinkedIn-first outbound agent that finds buyers from signals or your lists, researches each person and sends outreach in your voice across LinkedIn and email, with drafts reviewed before sending. Suits founders, sales teams and agencies whose buyers answer on LinkedIn.",
+  "pricing": {
+    "from": "$500/month",
+    "model": "per-seat",
+    "freeTrial": false,
+    "source": "https://www.joinvalley.co/pricing",
+    "quote": "Valley is $500 a month for your first seat and $200 for each seat after that, with LinkedIn, email and 1,000 credits in every seat.",
+    "checkedAt": "2026-12-02"
+  },
+  "facts": [
+    {
+      "claim": "Researches each buyer and sends outreach in your voice on LinkedIn and email",
+      "quote": "Valley finds relevant buyers, researches each person, and runs outreach in your voice across LinkedIn and email.",
+      "source": "https://www.joinvalley.co/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Finds prospects from live signals, natural-language search or your own lists",
+      "quote": "Find buyers from live signals, natural-language search or your own lists",
+      "source": "https://www.joinvalley.co/pricing",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "You review, edit and approve drafts before they go out",
+      "quote": "Yes. Review, edit and approve drafts before they go out. You choose the sending schedule and follow-up steps for your campaign.",
+      "source": "https://www.joinvalley.co/pricing",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Each seat connects one LinkedIn account",
+      "quote": "One seat connects one LinkedIn account. Email, onboarding and Slack support are included.",
+      "source": "https://www.joinvalley.co/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "Replies from all channels land in one inbox",
+      "quote": "Valley runs the sequence across your connected channels and brings replies into one inbox, so you can focus on the conversations that matter.",
+      "source": "https://www.joinvalley.co/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "claim": "No free trial; a guided setup instead",
+      "quote": "No. Instead of a trial, every new customer gets a one-time guided setup: a 45-minute onboarding call",
+      "source": "https://www.joinvalley.co/pricing",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "industries": [],
+  "affiliate": false
+}

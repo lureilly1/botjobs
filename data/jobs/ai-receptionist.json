@@ -3,7 +3,7 @@
   "title": "AI Receptionist",
   "category": "business-operations",
   "searchIntent": "ai receptionist to answer calls and book appointments",
-  "intro": "An AI receptionist answers the phone when nobody else can: it greets the caller, works out what they want, takes the details, and either books them in, passes on a message or puts the call through to a person. The good ones are judged on the handover rather than the greeting. A caller with a routine question should leave with an answer or an appointment; a caller with something urgent should reach a human quickly, and should never be left talking to a system that cannot help them.\n\nThe products below differ most in three places. First, what they connect to: a receptionist that cannot see your calendar, booking system or practice software can only take messages. Second, how they charge: per minute, per call or a flat monthly plan, which matters a great deal once call volume is known. Third, what happens out of hours, which is where most of the value is and where a wrong answer costs the most. Before choosing, ring a few of them as a customer would; it is the fastest way to hear the difference.\n\nGrok Bot templates for this job exist too, further down. They suit someone willing to wire up a phone number and calendar themselves, and they are much less finished than the products.",
+  "intro": "An AI receptionist answers the phone when nobody else can. It greets the caller, works out what they want, takes the details, then books them in, passes on a message or puts them through to a person. Judge it on the handover, not the greeting. A caller with a routine question should hang up with an answer or an appointment. A caller with something urgent should reach a human fast, and should never be stuck talking to a system that cannot help.\n\nThe products below differ most in three places. The first is what they connect to: a receptionist that cannot see your calendar, booking system or practice software can only take messages. The second is how they charge, whether per minute, per call or a flat monthly plan, which matters a great deal once you know your call volume. The third is what happens out of hours, when a wrong answer costs the most. If a vendor offers a trial or a demo line, call it the way a customer would. It is the quickest way to hear the difference.\n\nFurther down are Grok Bot templates for the same job. They suit someone willing to wire up a phone number and a calendar themselves, and they are far less finished than the products.",
   "introCurated": false,
   "relatedJobs": [
     "customer-support",
@@ -13,7 +13,128 @@
   "integrations": [
     "google calendar"
   ],
-  "tools": [],
+  "tools": [
+    {
+      "toolSlug": "ringcentral-ai-receptionist",
+      "rank": 1,
+      "fitReason": "Fits offices that want a receptionist tied into an existing phone system and CRM, with an easy route to a person. It is a general-purpose product: the page names healthcare as a fit but shows no dental or medical practice-management integration."
+    },
+    {
+      "toolSlug": "goodcall",
+      "rank": 2,
+      "fitReason": "A fit for small offices with uneven call lengths, since long calls do not cost more. Its dental and medical pages are guide-style articles; we found no named dental or EHR integration, so bookings land in a general calendar or CRM."
+    },
+    {
+      "toolSlug": "frontdesk-ai-receptionist",
+      "rank": 3,
+      "fitReason": "A fit for a small office that wants phone answering plus texting and a simple CRM in one plan. Dental and medical practices appear only in its industry list and in an article; we found no HIPAA statement or practice-management integration on the pages we read."
+    },
+    {
+      "toolSlug": "upfirst",
+      "rank": 4,
+      "fitReason": "A low-cost fit for a small office whose calls are short and few. Its dental page books into a calendar or CRM rather than a named dental PMS, and we found no HIPAA or BAA statement on the pages we read."
+    },
+    {
+      "toolSlug": "dialzara",
+      "rank": 5,
+      "fitReason": "Suits a small practice that wants low-cost coverage for overflow and after-hours calls. Its dental PMS link is data hand-off by email, SMS or webhook, not booking straight into the schedule, and we found no HIPAA or BAA statement."
+    },
+    {
+      "toolSlug": "smith-ai-receptionist",
+      "rank": 6,
+      "fitReason": "Suits offices that want an AI first line with human backup for the awkward calls. Its marketing is aimed at law firms; we found no dental or medical page for the AI product, and per-call pricing climbs quickly with volume."
+    },
+    {
+      "toolSlug": "medreception-ai",
+      "rank": 7,
+      "fitReason": "Suits a clinic that wants EMR booking and a vendor that states HIPAA compliance. The $299 entry plan is do-it-yourself; EMR scheduling and after-hours cover cost extra unless you take a managed plan from $495."
+    },
+    {
+      "toolSlug": "vosita-air",
+      "rank": 8,
+      "fitReason": "Fits a small medical practice already on, or willing to use, Vosita scheduling or one of its named systems. It handles administrative calls only, and the price rises with provider count."
+    },
+    {
+      "toolSlug": "rondah",
+      "rank": 9,
+      "fitReason": "Fits dental practices and multi-location groups that need booking inside the PMS and a signed BAA. Dental only, and you need a quote to learn the price."
+    },
+    {
+      "toolSlug": "dentina",
+      "rank": 10,
+      "fitReason": "A close fit for a dental practice on a supported PMS that wants bookings written straight into the schedule. Dental only, no published price, and live transfer needs the higher tier."
+    }
+  ],
+  "segments": [
+    {
+      "slug": "dental",
+      "industry": "dental",
+      "title": "Dental practices",
+      "searchTerm": "AI dental receptionist",
+      "intro": "Most of a dental front desk's phone time goes on a few kinds of call: booking and moving appointments, new patients asking whether the practice takes their insurance, recall reminders, and the occasional emergency. An AI receptionist earns its place if it handles the routine calls completely, by booking into the practice's own schedule, and recognises an emergency, such as a knocked-out tooth, swelling or uncontrolled bleeding, fast enough to reach a person.\n\nTwo things separate the dental products from general ones. The first is the practice management system. A receptionist that reads and writes appointments in the system the practice already runs can actually book; one that cannot only takes a message for the morning. Check that yours is supported by name. The second is patient privacy. In the US, what a patient says on a call is protected health information, so the practice needs the vendor to sign a business associate agreement (BAA). Where a vendor says it will, we note it below with the source. Where it says nothing, ask before signing up.\n\nEverything below comes from each vendor's own website. We have not used these products in a practice.",
+      "tools": [
+        {
+          "toolSlug": "rondah",
+          "rank": 1,
+          "fitReason": "Books straight into the practice management system, names Dentrix, Open Dental, Eaglesoft and Denticon among others, and says every practice signs a BAA. The strongest fit for a dental office, with the caveat that the price is quote-only."
+        },
+        {
+          "toolSlug": "dentina",
+          "rank": 2,
+          "fitReason": "Built for dental by a dentist, writes bookings back to Dentrix, Eaglesoft, Open Dental, Curve or Denticon during the call, and states HIPAA compliance. Price is set on a demo, and live transfers need the higher tier."
+        },
+        {
+          "toolSlug": "dialzara",
+          "rank": 3,
+          "fitReason": "Has a dental page that covers emergency triage to the on-call dentist and collecting insurance details, from $29 a month. It hands appointments to the PMS by email, SMS or webhook rather than booking into it, and we found no HIPAA statement."
+        },
+        {
+          "toolSlug": "goodcall",
+          "rank": 4,
+          "fitReason": "States HIPAA compliance and has a dental answering page, with billing per caller rather than per minute. Bookings go to a general calendar or CRM; we found no named dental PMS integration."
+        },
+        {
+          "toolSlug": "upfirst",
+          "rank": 5,
+          "fitReason": "The cheapest start here, with a dental answering page and a two-week trial. Books into general calendars rather than a dental PMS, and we found no HIPAA or BAA statement on its pages."
+        },
+        {
+          "toolSlug": "frontdesk-ai-receptionist",
+          "rank": 6,
+          "fitReason": "Lists dental practices among its industries and publishes a dental article. A general small-business receptionist with texting and a CRM; we found no PMS integration or HIPAA statement."
+        }
+      ]
+    },
+    {
+      "slug": "medical",
+      "industry": "medical",
+      "title": "Medical offices",
+      "searchTerm": "AI medical receptionist",
+      "intro": "A medical office phone line carries more risk than most. The same queue holds appointment changes, prescription refill requests, billing questions, and patients describing symptoms that may be urgent. An AI receptionist can take the first three off the front desk. The fourth is the test: it must never give medical advice, and it must recognise when a caller needs a clinician or emergency services and send them there without delay.\n\nCheck three things before choosing. Integration: does it book directly into your scheduling or electronic health record system, or only take messages for staff to re-enter? Privacy: in the US, anything a patient says on the call is protected health information, so the vendor must be willing to sign a business associate agreement (BAA). We note that below only where the vendor states it. Escalation: how does it hand a call to a person, what does it do when nobody answers, and is every call recorded and summarised so staff can follow up?\n\nEverything below comes from each vendor's own website. We have not used these products in a clinic.",
+      "tools": [
+        {
+          "toolSlug": "medreception-ai",
+          "rank": 1,
+          "fitReason": "Built for medical practices, books into the EMR and states HIPAA compliance verified by Compliancy Group. The $299 self-serve plan charges extra for EMR scheduling; the managed plans from $495 include it."
+        },
+        {
+          "toolSlug": "vosita-air",
+          "rank": 2,
+          "fitReason": "A medical receptionist that works with athenahealth, CGM MEDISOFT and Lytec as well as Vosita's own scheduling, and says plainly that it does not handle clinical questions or emergencies. Its site links to a BAA request; price rises with provider count."
+        },
+        {
+          "toolSlug": "goodcall",
+          "rank": 3,
+          "fitReason": "States HIPAA compliance and has a page for medical offices, with per-caller billing. Bookings go to a general calendar or CRM, so it suits offices without EHR scheduling needs."
+        },
+        {
+          "toolSlug": "frontdesk-ai-receptionist",
+          "rank": 4,
+          "fitReason": "Names medical practices among the industries it serves. General-purpose: we found no EHR integration or HIPAA statement, so confirm both before letting it near patient calls."
+        }
+      ]
+    }
+  ],
   "bots": [
     {
       "botSlug": "phone-receptionist",
