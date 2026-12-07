@@ -1,0 +1,37 @@
+{
+  "slug": "sentinel",
+  "name": "Sentinel",
+  "grokShareUrl": "https://x.ai/bot/M4UpUmRu-6_JXPsMRB5yI",
+  "botId": "M4UpUmRu-6_JXPsMRB5yI",
+  "creator": {
+    "handle": null,
+    "name": "Patrick",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/sentinel"
+  },
+  "description": null,
+  "official": {
+    "title": "Sentinel by Patrick",
+    "description": "A security gatekeeper for your Grok Bot team. It checks your connectors, plugins, skills, templates, and files, marks each one SAFE, RISKY, or REMOVE,...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/sentinel"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

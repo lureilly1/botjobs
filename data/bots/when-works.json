@@ -1,0 +1,36 @@
+{
+  "slug": "when-works",
+  "name": "When Works",
+  "grokShareUrl": "https://x.ai/bot/6ciCBFihlomdD1As3cYBv",
+  "botId": "6ciCBFihlomdD1As3cYBv",
+  "creator": {
+    "handle": null,
+    "name": "Nims",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/when-works"
+  },
+  "description": null,
+  "official": {
+    "resolves": false,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/when-works"
+    }
+  ],
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "deadChecks": 1
+}

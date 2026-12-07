@@ -17,7 +17,7 @@
     "title": "Trading Journal by Hoem",
     "description": "An evidence-based trading journal and plan coach for people who already trade. Log ideas, fills and exits by chat, voice, CSV or screenshot, challenge...",
     "resolves": true,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -35,7 +35,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-09-28",
-  "lastSeenAt": "2026-11-30"
+  "lastSeenAt": "2026-12-07"
 }

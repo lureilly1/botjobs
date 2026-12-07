@@ -1,0 +1,37 @@
+{
+  "slug": "santabot",
+  "name": "SantaBot",
+  "grokShareUrl": "https://x.ai/bot/NhImM5cGtvHlalSFlTHeu",
+  "botId": "NhImM5cGtvHlalSFlTHeu",
+  "creator": {
+    "handle": null,
+    "name": "Daily Bot Hub",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/santabot"
+  },
+  "description": null,
+  "official": {
+    "title": "SantaBot by Moe",
+    "description": "Your free Christmas gift helper. Tell it about anyone on your list, their likes, hobbies and budget, and it finds real gifts they'll love.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/santabot"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

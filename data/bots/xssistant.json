@@ -1,0 +1,37 @@
+{
+  "slug": "xssistant",
+  "name": "Xssistant",
+  "grokShareUrl": "https://x.ai/bot/fObiyZbdETsAwYyS0nTup",
+  "botId": "fObiyZbdETsAwYyS0nTup",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/xssistant"
+  },
+  "description": null,
+  "official": {
+    "title": "Xssistant by Jonah",
+    "description": "Your personal link library. Send it any X post, YouTube video or website and it saves, transcribes, tags and files it in a searchable library you can...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/xssistant"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

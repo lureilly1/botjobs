@@ -1,0 +1,37 @@
+{
+  "slug": "publicist-shop-manager",
+  "name": "Publicist & Shop Manager",
+  "grokShareUrl": "https://x.ai/bot/vWvRxe4Zo91fhwdj6T4xj",
+  "botId": "vWvRxe4Zo91fhwdj6T4xj",
+  "creator": {
+    "handle": null,
+    "name": "Gigi Jolie - UGC Creator",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/publicist-shop-manager"
+  },
+  "description": null,
+  "official": {
+    "title": "Publicist & Shop Manager",
+    "description": "A publicist and small-shop manager for creators. It finds gift guides, podcasts and essay pitches, drafts them in your voice, and helps run your...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/publicist-shop-manager"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

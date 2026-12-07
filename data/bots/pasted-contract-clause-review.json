@@ -1,0 +1,37 @@
+{
+  "slug": "pasted-contract-clause-review",
+  "name": "Pasted Contract Clause Review",
+  "grokShareUrl": "https://x.ai/bot/tdbOdJEBhvAlAhmcZRv1J",
+  "botId": "tdbOdJEBhvAlAhmcZRv1J",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/pasted-contract-clause-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Pasted Contract Clause Review by dragon",
+    "description": "Pasted Contract Clause Review reads only the contract text you paste, plus any review playbook, prior draft, or question list you include. It lists...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/pasted-contract-clause-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

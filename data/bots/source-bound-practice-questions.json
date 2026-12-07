@@ -1,0 +1,37 @@
+{
+  "slug": "source-bound-practice-questions",
+  "name": "Source-Bound Practice Questions",
+  "grokShareUrl": "https://x.ai/bot/xKcDHwQchrPF74GilRrpU",
+  "botId": "xKcDHwQchrPF74GilRrpU",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/source-bound-practice-questions"
+  },
+  "description": null,
+  "official": {
+    "title": "Source-Bound Practice Questions by dragon",
+    "description": "Write a small set of practice questions from notes or excerpts you paste and have the right to use, with each question citing a passage and model...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/source-bound-practice-questions"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

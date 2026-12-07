@@ -1,0 +1,37 @@
+{
+  "slug": "expense-clerk",
+  "name": "Expense Clerk",
+  "grokShareUrl": "https://x.ai/bot/cT5sbAax8DQX-knglnF7q",
+  "botId": "cT5sbAax8DQX-knglnF7q",
+  "creator": {
+    "handle": "wallaceyap5558",
+    "name": null,
+    "url": "https://x.com/wallaceyap5558"
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/expense-clerk"
+  },
+  "description": null,
+  "official": {
+    "title": "Expense Clerk by Wallace",
+    "description": "Snap a receipt and it's read, filed in your Google Drive by date, and logged to your own expense sheet with monthly and category totals. Records only,...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/expense-clerk"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

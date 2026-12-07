@@ -1,0 +1,37 @@
+{
+  "slug": "council-decision-board",
+  "name": "Council · Decision Board",
+  "grokShareUrl": "https://x.ai/bot/_mjn7GzRHZH6Ovki4nzaU",
+  "botId": "_mjn7GzRHZH6Ovki4nzaU",
+  "creator": {
+    "handle": null,
+    "name": "Ryan O'Connor",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/council-decision-board"
+  },
+  "description": null,
+  "official": {
+    "title": "Council · Decision Board by Ryan",
+    "description": "Brings any big decision to a five-advisor council, and a Chairman gives you the call, the biggest risk, and the next three steps. It's part of the...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/council-decision-board"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

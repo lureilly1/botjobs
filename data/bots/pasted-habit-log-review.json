@@ -1,0 +1,37 @@
+{
+  "slug": "pasted-habit-log-review",
+  "name": "Pasted Habit Log Review",
+  "grokShareUrl": "https://x.ai/bot/XHrXw_99vz5R9CM85YbdX",
+  "botId": "XHrXw_99vz5R9CM85YbdX",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/pasted-habit-log-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Pasted Habit Log Review by dragon",
+    "description": "Pasted Habit Log Review quotes completions and misses from habit rules and a dated log you paste, and computes streaks only from consecutive dates in...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/pasted-habit-log-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

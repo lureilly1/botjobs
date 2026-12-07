@@ -1,0 +1,37 @@
+{
+  "slug": "after-hours-receptionist-2-55mbfh",
+  "name": "After-Hours Receptionist · @jayzetd",
+  "grokShareUrl": "https://x.ai/bot/55mBfhfzkbYZMdqsRdhx3",
+  "botId": "55mBfhfzkbYZMdqsRdhx3",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/after-hours-receptionist-2"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · After-Hours Receptionist by Johannes",
+    "description": "Sorts after-hours inquiries in the bot's own Grok Bot inbox and drafts holding replies for you to review and send yourself.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/after-hours-receptionist-2"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

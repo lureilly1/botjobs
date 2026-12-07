@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/d6TzQOp5Hk7i2fnU2X7kx",
   "botId": "d6TzQOp5Hk7i2fnU2X7kx",
   "creator": {
-    "handle": null,
-    "name": "Trực Ca",
-    "url": null
+    "name": "Trực Ca"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-11-30",
-  "lastSeenAt": "2026-11-30"
+  "lastSeenAt": "2026-12-07"
 }

@@ -17,7 +17,7 @@
     "title": "Ducky by Ed",
     "description": "A calm thinking partner for bugs and half-formed requirements. It asks questions any time, and it will not suggest a fix until the goal, the proof, the...",
     "resolves": true,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -35,7 +35,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-09-28",
-  "lastSeenAt": "2026-11-30"
+  "lastSeenAt": "2026-12-07"
 }

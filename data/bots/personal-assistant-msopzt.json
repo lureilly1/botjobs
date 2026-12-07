@@ -17,7 +17,7 @@
     "title": "Personal Assistant Template by Jennifer",
     "description": "For busy people whose life admin keeps slipping. It tracks bills, renewals, subscriptions and appointments and sends a weekly look-ahead of what is due....",
     "resolves": true,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -30,7 +30,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-10-26",
-  "lastSeenAt": "2026-11-30"
+  "lastSeenAt": "2026-12-07"
 }

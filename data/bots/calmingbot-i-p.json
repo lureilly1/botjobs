@@ -1,0 +1,37 @@
+{
+  "slug": "calmingbot-i-p",
+  "name": "CalmingBot - I🧠P",
+  "grokShareUrl": "https://x.ai/bot/osRAyemlGtapQgLwRmIy9",
+  "botId": "osRAyemlGtapQgLwRmIy9",
+  "creator": {
+    "handle": null,
+    "name": "I Think Product",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/calmingbot-i-p"
+  },
+  "description": null,
+  "official": {
+    "title": "CalmingBot - I🧠P by TheHonestPM",
+    "description": "A soft, gentle daily calm message for anyone working on anxiety spikes, overreacting, imposter syndrome, or stress. Under 100 words each day: why it...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/calmingbot-i-p"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

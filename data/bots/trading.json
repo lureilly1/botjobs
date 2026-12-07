@@ -18,7 +18,7 @@
     "title": "Trading by Travis",
     "description": "A rules-based stock trading bot for one dedicated brokerage account. It runs news-driven day trades and short wave clips with a hard kill switch and a...",
     "resolves": false,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -31,8 +31,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-09-01",
   "lastSeenAt": "2026-09-01",
-  "deadChecks": 1
+  "deadChecks": 2
 }

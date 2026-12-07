@@ -1,0 +1,36 @@
+{
+  "slug": "lean-agent-os-a-grok-bot-that-remembers-and-runs-itself",
+  "name": "Lean Agent OS: a Grok Bot that remembers and runs itself",
+  "grokShareUrl": "https://x.ai/bot/yGaTmdKeASD_vUKLKuAg8",
+  "botId": "yGaTmdKeASD_vUKLKuAg8",
+  "creator": {
+    "handle": null,
+    "name": "Lean Agent OS",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/lean-agent-os-a-grok-bot-that-remembers-and-runs-itself"
+  },
+  "description": null,
+  "official": {
+    "resolves": false,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/lean-agent-os-a-grok-bot-that-remembers-and-runs-itself"
+    }
+  ],
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "deadChecks": 1
+}

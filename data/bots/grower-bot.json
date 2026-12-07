@@ -1,0 +1,37 @@
+{
+  "slug": "grower-bot",
+  "name": "Prompt Upgrader",
+  "grokShareUrl": "https://x.ai/bot/59z-K3N9ZGNTpWHCHo_cw",
+  "botId": "59z-K3N9ZGNTpWHCHo_cw",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/grower-bot"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Grower Bot by Johannes",
+    "description": "Reviews your bot team for gaps and drafts prompt upgrades with a before and after check. Nothing changes without your approval.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/grower-bot"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

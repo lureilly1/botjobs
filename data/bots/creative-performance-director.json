@@ -1,0 +1,37 @@
+{
+  "slug": "creative-performance-director",
+  "name": "Creative & Performance Director",
+  "grokShareUrl": "https://x.ai/bot/XaDdFBpRBPTfxwztCokC_",
+  "botId": "XaDdFBpRBPTfxwztCokC_",
+  "creator": {
+    "handle": null,
+    "name": "Gigi Jolie - UGC Creator",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/creative-performance-director"
+  },
+  "description": null,
+  "official": {
+    "title": "Creative & Performance Director",
+    "description": "A creative quality gate for UGC creators and small creator teams. It scores videos, hooks and pitches, coaches editors with a rubric, checks brand...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/creative-performance-director"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

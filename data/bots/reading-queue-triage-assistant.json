@@ -1,0 +1,37 @@
+{
+  "slug": "reading-queue-triage-assistant",
+  "name": "Reading Queue Triage Assistant",
+  "grokShareUrl": "https://x.ai/bot/UPcjs-uqkkTBLN9VutMcQ",
+  "botId": "UPcjs-uqkkTBLN9VutMcQ",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/reading-queue-triage-assistant"
+  },
+  "description": null,
+  "official": {
+    "title": "Reading Queue Triage Assistant by dragon",
+    "description": "A later reading pile is not a plan for what to read next. Paste de-identified titles, notes, a current goal, and a hard Now capacity to get...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/reading-queue-triage-assistant"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

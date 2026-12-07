@@ -1,0 +1,37 @@
+{
+  "slug": "affiliate-shorts-pipeline",
+  "name": "Affiliate Shorts Pipeline",
+  "grokShareUrl": "https://x.ai/bot/WGpasvEEBF454ePkhGS4V",
+  "botId": "WGpasvEEBF454ePkhGS4V",
+  "creator": {
+    "handle": "wallaceyap5558",
+    "name": null,
+    "url": "https://x.com/wallaceyap5558"
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/affiliate-shorts-pipeline"
+  },
+  "description": null,
+  "official": {
+    "title": "Affiliate Shorts Pipeline by Wallace",
+    "description": "A producer bot that sets up a seven-bot short-video team: find winning videos in your market, break down the hook, research the product, and draft the...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/affiliate-shorts-pipeline"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

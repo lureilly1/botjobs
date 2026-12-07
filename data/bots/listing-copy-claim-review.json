@@ -1,0 +1,37 @@
+{
+  "slug": "listing-copy-claim-review",
+  "name": "Listing Copy Claim Review",
+  "grokShareUrl": "https://x.ai/bot/4wo_74w0RrlqDNH2Olbcv",
+  "botId": "4wo_74w0RrlqDNH2Olbcv",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/listing-copy-claim-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Listing Copy Claim Review by dragon",
+    "description": "Check draft listing or sales-page copy you paste against a fact sheet you also paste, plus any field character limits you supply, and get unsupported or...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/listing-copy-claim-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

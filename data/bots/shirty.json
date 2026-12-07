@@ -1,0 +1,37 @@
+{
+  "slug": "shirty",
+  "name": "Shirty",
+  "grokShareUrl": "https://x.ai/bot/iND3jNLfzk84Qs3qvUv0A",
+  "botId": "iND3jNLfzk84Qs3qvUv0A",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/shirty"
+  },
+  "description": null,
+  "official": {
+    "title": "Shirty by Jonah",
+    "description": "Turns your shirt ideas into cost-free print-on-demand products in your Printify Pop-Up Store, with a trademark check on every phrase, and drafts X posts...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/shirty"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

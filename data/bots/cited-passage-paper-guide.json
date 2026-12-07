@@ -1,0 +1,37 @@
+{
+  "slug": "cited-passage-paper-guide",
+  "name": "Cited Passage Paper Guide",
+  "grokShareUrl": "https://x.ai/bot/N1uKIZbB6-osK2qxAE5tK",
+  "botId": "N1uKIZbB6-osK2qxAE5tK",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/cited-passage-paper-guide"
+  },
+  "description": null,
+  "official": {
+    "title": "Cited Passage Paper Guide by dragon",
+    "description": "Paste excerpts you have the right to process and ask one concrete question, then get statements in those excerpts separated from inferences and from...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/cited-passage-paper-guide"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

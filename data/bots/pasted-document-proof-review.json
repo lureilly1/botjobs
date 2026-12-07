@@ -1,0 +1,37 @@
+{
+  "slug": "pasted-document-proof-review",
+  "name": "Pasted Document Proof Review",
+  "grokShareUrl": "https://x.ai/bot/Af8lD1D3YkqgM8npE5Ivu",
+  "botId": "Af8lD1D3YkqgM8npE5Ivu",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/pasted-document-proof-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Pasted Document Proof Review by dragon",
+    "description": "Pasted Document Proof Review lists typo or spelling candidates, heading or numbering inconsistencies, and empty or malformed links from a document you...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/pasted-document-proof-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

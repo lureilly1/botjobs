@@ -1,0 +1,37 @@
+{
+  "slug": "social-content-desk-iyoqnj",
+  "name": "Post Planner",
+  "grokShareUrl": "https://x.ai/bot/IyOQ_NjlcPoUavZ-b74eV",
+  "botId": "IyOQ_NjlcPoUavZ-b74eV",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/social-content-desk"
+  },
+  "description": null,
+  "official": {
+    "title": "BW - Social Content Desk by Johannes",
+    "description": "Plans a weekly post calendar and drafts social posts in your voice. Drafts only: it never posts, schedules or messages anyone.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/social-content-desk"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

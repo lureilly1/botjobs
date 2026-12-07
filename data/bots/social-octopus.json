@@ -1,0 +1,37 @@
+{
+  "slug": "social-octopus",
+  "name": "Social Octopus",
+  "grokShareUrl": "https://x.ai/bot/eC9Tx42KOw7M7cc43WPV4",
+  "botId": "eC9Tx42KOw7M7cc43WPV4",
+  "creator": {
+    "handle": null,
+    "name": "Moonya AI",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/social-octopus"
+  },
+  "description": null,
+  "official": {
+    "title": "Social Octopus by Nemanja",
+    "description": "Social Octopus learns your brand from your website and hands you finished, ready-to-post content for free: designed carousels, Stories, Reels, captions...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/social-octopus"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

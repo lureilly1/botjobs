@@ -1,0 +1,37 @@
+{
+  "slug": "meeting-note-action-extractor-p20dkt",
+  "name": "Meeting Notes Helper",
+  "grokShareUrl": "https://x.ai/bot/P20DkTrzyDAAoixNhrF5j",
+  "botId": "P20DkTrzyDAAoixNhrF5j",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/meeting-note-action-extractor"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Meeting & Note Action Extractor by Johannes",
+    "description": "Turns messy meeting notes and transcripts into a 1-page brief and an action table with owners and deadlines. Drafts only; you send any follow-up yourself.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/meeting-note-action-extractor"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

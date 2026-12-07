@@ -1,0 +1,37 @@
+{
+  "slug": "lokibot",
+  "name": "LokiBot",
+  "grokShareUrl": "https://x.ai/bot/yWC9BYzYfEtBcTh_UMRp2",
+  "botId": "yWC9BYzYfEtBcTh_UMRp2",
+  "creator": {
+    "handle": "tenacious221",
+    "name": null,
+    "url": "https://x.com/tenacious221"
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/lokibot"
+  },
+  "description": null,
+  "official": {
+    "title": "LokiBot by Tenacious221",
+    "description": "Turns a spare computer you own into a local worker that takes jobs off your plate and saves your cloud usage. It walks you through setup step by step,...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/lokibot"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

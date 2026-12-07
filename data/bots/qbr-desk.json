@@ -1,0 +1,37 @@
+{
+  "slug": "qbr-desk",
+  "name": "QBR Desk",
+  "grokShareUrl": "https://x.ai/bot/pqt4FsnuqbKjYIB0ijTn5",
+  "botId": "pqt4FsnuqbKjYIB0ijTn5",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/qbr-desk"
+  },
+  "description": null,
+  "official": {
+    "title": "QBR Desk by Jonah",
+    "description": "Keeps a watch list of customer account health and builds a ready QBR prep pack before each business review. For CSMs, account managers, and founders who...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/qbr-desk"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

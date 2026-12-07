@@ -1,0 +1,37 @@
+{
+  "slug": "storefront-growth-social-calendar",
+  "name": "Storefront Growth & Social Calendar",
+  "grokShareUrl": "https://x.ai/bot/Tzq0_pNZvzcYOFtwa1Iyb",
+  "botId": "Tzq0_pNZvzcYOFtwa1Iyb",
+  "creator": {
+    "handle": null,
+    "name": "Wild Canary Racing",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/storefront-growth-social-calendar"
+  },
+  "description": null,
+  "official": {
+    "title": "Storefront Growth & Social Calendar",
+    "description": "Turns the products you already sell into more sales: a weekly sales scorecard, a 14-day content calendar of genuinely useful posts, bundle and...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/storefront-growth-social-calendar"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

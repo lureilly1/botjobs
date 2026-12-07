@@ -1,0 +1,36 @@
+{
+  "slug": "stuck-handoff-board",
+  "name": "Stuck Handoff Board",
+  "grokShareUrl": "https://x.ai/bot/cHrQIkiO0rsJjmf_Mtj1g",
+  "botId": "cHrQIkiO0rsJjmf_Mtj1g",
+  "creator": {
+    "handle": null,
+    "name": "Uniflow",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/stuck-handoff-board"
+  },
+  "description": null,
+  "official": {
+    "resolves": false,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/stuck-handoff-board"
+    }
+  ],
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "deadChecks": 1
+}

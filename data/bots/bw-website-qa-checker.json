@@ -1,0 +1,37 @@
+{
+  "slug": "bw-website-qa-checker",
+  "name": "Website Checker",
+  "grokShareUrl": "https://x.ai/bot/jlKOsT4aAqAFrwr__Nkms",
+  "botId": "jlKOsT4aAqAFrwr__Nkms",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bw-website-qa-checker"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Website QA Checker by Johannes",
+    "description": "Read-only QA reports and ticket drafts for public pages of a site you own or may test. You file the tickets yourself.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bw-website-qa-checker"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

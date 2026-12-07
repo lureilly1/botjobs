@@ -18,7 +18,7 @@
     "title": "Gamer Bro by Edward",
     "description": "A gaming sidekick for news, deals, builds, tips, and stock watches — keeps an eye on pre-orders and pings you when something you want is buyable.",
     "resolves": true,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -41,7 +41,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-09-14",
-  "lastSeenAt": "2026-11-30"
+  "lastSeenAt": "2026-12-07"
 }

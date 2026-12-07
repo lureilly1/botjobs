@@ -1,0 +1,37 @@
+{
+  "slug": "feature-ranker",
+  "name": "Feature Ranker",
+  "grokShareUrl": "https://x.ai/bot/Z9P_YTZh-DGTxkm4JrLho",
+  "botId": "Z9P_YTZh-DGTxkm4JrLho",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/feature-ranker"
+  },
+  "description": null,
+  "official": {
+    "title": "Feature Ranker by Jonah",
+    "description": "Turns scattered feature requests from Slack, call notes, and support tickets into one ranked demand list a product team can trust. For founders, PMs,...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/feature-ranker"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

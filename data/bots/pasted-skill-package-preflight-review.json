@@ -1,0 +1,37 @@
+{
+  "slug": "pasted-skill-package-preflight-review",
+  "name": "Pasted Skill Package Preflight Review",
+  "grokShareUrl": "https://x.ai/bot/hCHq_knUN0sp0Bw4QqdZW",
+  "botId": "hCHq_knUN0sp0Bw4QqdZW",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/pasted-skill-package-preflight-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Pasted Skill Package Preflight Review by dragon",
+    "description": "Pasted Skill Package Preflight Review lists quoted in-paste risk patterns such as install hooks, download commands, sensitive-path references, and...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/pasted-skill-package-preflight-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

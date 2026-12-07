@@ -17,7 +17,7 @@
     "title": "XChat 사례 큐레이터 봇 by Brandon",
     "description": "X에서 Grok Bot 같은 주제의 새 활용 사례를 주기적으로 찾아, 템플릿이나 구체적인 사용법이 있는 글만 골라 요약·번역해 내 XChat 그룹에 올려주는 봇이에요. 커뮤니티 운영자에게 맞아요.",
     "resolves": false,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -35,8 +35,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-09-28",
-  "lastSeenAt": "2026-11-30",
-  "deadChecks": 1
+  "lastSeenAt": "2026-12-07",
+  "deadChecks": 2
 }

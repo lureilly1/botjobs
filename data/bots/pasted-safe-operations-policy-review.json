@@ -1,0 +1,37 @@
+{
+  "slug": "pasted-safe-operations-policy-review",
+  "name": "Pasted Safe-Operations Policy Review",
+  "grokShareUrl": "https://x.ai/bot/lJahWSFiJQXYPDW2NFGiv",
+  "botId": "lJahWSFiJQXYPDW2NFGiv",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/pasted-safe-operations-policy-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Pasted Safe-Operations Policy Review by dragon",
+    "description": "Pasted Safe-Operations Policy Review maps proposed or recorded actions you paste to quoted buckets in the policy or ledger you paste: allowed without...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/pasted-safe-operations-policy-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

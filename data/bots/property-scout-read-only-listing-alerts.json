@@ -16,7 +16,7 @@
     "title": "Property Scout by Johannes",
     "description": "Read-only alerts for new or changed rental and home listings that pass your filters. Not advice.",
     "resolves": false,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -29,8 +29,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-10-26",
   "lastSeenAt": "2026-11-23",
-  "deadChecks": 1
+  "deadChecks": 2
 }

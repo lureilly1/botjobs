@@ -1,0 +1,37 @@
+{
+  "slug": "it-bot",
+  "name": "Tech Helper",
+  "grokShareUrl": "https://x.ai/bot/gz_e3jNRLdlZSAWkRp0ji",
+  "botId": "gz_e3jNRLdlZSAWkRp0ji",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/it-bot"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · IT Bot by Johannes",
+    "description": "Read-first desktop and account tech helper: diagnoses computer, browser and app issues and drafts commands that wait for your explicit yes before...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/it-bot"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

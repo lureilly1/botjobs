@@ -1,0 +1,37 @@
+{
+  "slug": "parts-list-tally-from-sheets-or-receipts",
+  "name": "Parts List Tally from Sheets or Receipts",
+  "grokShareUrl": "https://x.ai/bot/g2wBB_DVkVikXNGwPTqCs",
+  "botId": "g2wBB_DVkVikXNGwPTqCs",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/parts-list-tally-from-sheets-or-receipts"
+  },
+  "description": null,
+  "official": {
+    "title": "Parts List Tally from Sheets or Receipts by dragon",
+    "description": "Combine quantities from one or more parts lists, order texts, or receipt transcriptions you paste, each with a source ID; get a merged count by part...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/parts-list-tally-from-sheets-or-receipts"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

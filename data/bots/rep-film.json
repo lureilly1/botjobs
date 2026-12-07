@@ -1,0 +1,37 @@
+{
+  "slug": "rep-film",
+  "name": "Rep Film",
+  "grokShareUrl": "https://x.ai/bot/QsxNl31chLrZVXMBcfdpg",
+  "botId": "QsxNl31chLrZVXMBcfdpg",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/rep-film"
+  },
+  "description": null,
+  "official": {
+    "title": "Rep Film by Jonah",
+    "description": "Turns a sales call recording or transcript into timestamped coaching notes a rep can act on next call. For sales reps, founders who sell, and managers...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/rep-film"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

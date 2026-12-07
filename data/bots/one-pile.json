@@ -1,0 +1,37 @@
+{
+  "slug": "one-pile",
+  "name": "One Pile",
+  "grokShareUrl": "https://x.ai/bot/TepXZbdRibiYNT6PdkQbw",
+  "botId": "TepXZbdRibiYNT6PdkQbw",
+  "creator": {
+    "handle": null,
+    "name": "Nims",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/one-pile"
+  },
+  "description": null,
+  "official": {
+    "title": "One Pile by nirmal",
+    "description": "One Pile gets one realistic chore session done right now, and its first result is a timed plan that fits your spare minutes, with a good enough stopping...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/one-pile"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

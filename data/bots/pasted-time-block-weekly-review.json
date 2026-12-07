@@ -1,0 +1,37 @@
+{
+  "slug": "pasted-time-block-weekly-review",
+  "name": "Pasted Time-Block Weekly Review",
+  "grokShareUrl": "https://x.ai/bot/OTPOTYfLO7cDlQ9ifeOUg",
+  "botId": "OTPOTYfLO7cDlQ9ifeOUg",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/pasted-time-block-weekly-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Pasted Time-Block Weekly Review by dragon",
+    "description": "Pasted Time-Block Weekly Review proposes a conflict-checked time-block plan from a task list and free windows you paste, and writes a short weekly...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/pasted-time-block-weekly-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

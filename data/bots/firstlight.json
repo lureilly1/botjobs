@@ -17,7 +17,7 @@
     "title": "firstlight by P-Jay",
     "description": "firstlight helps newcomers get started on Grok Bot — by doing, not by reading a manual. Stop staring at a blank chat: real micro-actions for memory,...",
     "resolves": false,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -36,8 +36,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-09-28",
-  "lastSeenAt": "2026-11-30",
-  "deadChecks": 1
+  "lastSeenAt": "2026-12-07",
+  "deadChecks": 2
 }

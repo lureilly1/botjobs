@@ -1,0 +1,37 @@
+{
+  "slug": "affiliate-marketing-manager",
+  "name": "Affiliate Marketing Manager",
+  "grokShareUrl": "https://x.ai/bot/FqXL-Wgnljh2bv4ruyvfO",
+  "botId": "FqXL-Wgnljh2bv4ruyvfO",
+  "creator": {
+    "handle": null,
+    "name": "Gigi Jolie - UGC Creator",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/affiliate-marketing-manager"
+  },
+  "description": null,
+  "official": {
+    "title": "Affiliate Marketing Manager",
+    "description": "An affiliate marketing manager for creators: finds products worth promoting, verifies links, prices and commissions, builds storefront collections and...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/affiliate-marketing-manager"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

@@ -4,9 +4,7 @@
   "grokShareUrl": "https://x.ai/bot/6wzVM3x5nvbHzmAIS-ORp",
   "botId": "6wzVM3x5nvbHzmAIS-ORp",
   "creator": {
-    "handle": null,
-    "name": "Bladeworks Bots",
-    "url": null
+    "name": "Bladeworks Bots"
   },
   "sourceUrl": null,
   "discoveredVia": {
@@ -33,5 +31,5 @@
   "linkStatus": "live",
   "lastVerifiedAt": "2026-11-30",
   "firstSeenAt": "2026-11-30",
-  "lastSeenAt": "2026-11-30"
+  "lastSeenAt": "2026-12-07"
 }

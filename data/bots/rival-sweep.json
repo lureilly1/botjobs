@@ -1,0 +1,37 @@
+{
+  "slug": "rival-sweep",
+  "name": "Rival Sweep",
+  "grokShareUrl": "https://x.ai/bot/0IzcVGP4FtY9zVuOf9ECC",
+  "botId": "0IzcVGP4FtY9zVuOf9ECC",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/rival-sweep"
+  },
+  "description": null,
+  "official": {
+    "title": "Rival Sweep by Jonah",
+    "description": "Watches your named competitors and reports what changed: launches, pricing, and messaging, with a source for every item. For founders, marketers, and...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/rival-sweep"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

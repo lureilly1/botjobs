@@ -1,0 +1,37 @@
+{
+  "slug": "doctor-bot",
+  "name": "Health Log Keeper",
+  "grokShareUrl": "https://x.ai/bot/u-IKbinS9EjaSHoHs0oyY",
+  "botId": "u-IKbinS9EjaSHoHs0oyY",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/doctor-bot"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Doctor Bot by Johannes",
+    "description": "Helps you prepare for doctor visits with symptom and medication logs, question lists and plain-English summaries of your visit notes. AI, not a doctor;...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/doctor-bot"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

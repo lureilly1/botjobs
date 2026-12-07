@@ -14,9 +14,9 @@
   "description": null,
   "official": {
     "title": "监工 by han",
-    "description": "多 Agent 团队的运营监工。用一流代理运营方法盯用户帐户用量、管交付质量、监管其他助手权限，执行接单与外发门禁，但不替你对外发送或花钱。",
+    "description": "面向多岗交付团队的运营监工。按风险分级盯用量与质量、监管其他助手权限，对外发送和花钱先出草稿等人审，不替你拍板。",
     "resolves": true,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -29,7 +29,7 @@
   ],
   "evidenceLevel": "link-verified",
   "linkStatus": "live",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-11-23",
-  "lastSeenAt": "2026-11-30"
+  "lastSeenAt": "2026-12-07"
 }

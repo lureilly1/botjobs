@@ -1,0 +1,37 @@
+{
+  "slug": "spend-sniper",
+  "name": "Spend Sniper",
+  "grokShareUrl": "https://x.ai/bot/h-pgCvgC_rqX0rTkktpFe",
+  "botId": "h-pgCvgC_rqX0rTkktpFe",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/spend-sniper"
+  },
+  "description": null,
+  "official": {
+    "title": "Spend Sniper by Jonah",
+    "description": "Audits paid ad accounts for wasted spend and hands back a ranked list of recommended changes. Read-only: it never changes bids, budgets, or campaigns.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/spend-sniper"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

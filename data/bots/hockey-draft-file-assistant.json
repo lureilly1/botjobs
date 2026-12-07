@@ -1,0 +1,37 @@
+{
+  "slug": "hockey-draft-file-assistant",
+  "name": "冰球选秀档案助手 (Hockey Draft File Assistant)",
+  "grokShareUrl": "https://x.ai/bot/znpt5SyIVkqlO4FuRlGLe",
+  "botId": "znpt5SyIVkqlO4FuRlGLe",
+  "creator": {
+    "handle": null,
+    "name": "zhang uo guo",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/hockey-draft-file-assistant"
+  },
+  "description": null,
+  "official": {
+    "title": "冰球选秀档案助手（Hockey Draft File Assistant）",
+    "description": "给冰球家庭的选秀档案、赛季追踪和邮件草稿助手，帮冰球家庭把比赛数据、录像集锦和学业进度整理成选秀档案，并按 OHL、USHL、NCAA 的时间点起草给球队或教练的信件。只出草稿，由监护人核对后自己发送。不做经纪人，不保证选秀或录取，也不把孩子的个人信息写入记忆。",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/hockey-draft-file-assistant"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

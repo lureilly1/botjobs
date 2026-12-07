@@ -1,0 +1,37 @@
+{
+  "slug": "feedback-evidence-organizer",
+  "name": "Feedback Evidence Organizer",
+  "grokShareUrl": "https://x.ai/bot/FmMsyI8Q9zXfQqjry-DCp",
+  "botId": "FmMsyI8Q9zXfQqjry-DCp",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/feedback-evidence-organizer"
+  },
+  "description": null,
+  "official": {
+    "title": "Feedback Evidence Organizer by dragon",
+    "description": "Repeated follow-ups aren't more customers. Turn pasted, de-identified feedback into source-linked themes, separate record and explicit customer-ID...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/feedback-evidence-organizer"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

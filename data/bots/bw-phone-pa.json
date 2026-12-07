@@ -1,0 +1,37 @@
+{
+  "slug": "bw-phone-pa",
+  "name": "Phone Assistant",
+  "grokShareUrl": "https://x.ai/bot/vScgJ1uIu5UNg9GADsmaU",
+  "botId": "vScgJ1uIu5UNg9GADsmaU",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bw-phone-pa"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Phone PA by Johannes",
+    "description": "Turns quick chat notes into phone calendar events, reminders and contact lookups on iPhone or Samsung, and changes nothing until you say yes.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bw-phone-pa"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

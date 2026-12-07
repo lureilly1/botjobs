@@ -1,0 +1,37 @@
+{
+  "slug": "ticket-desk",
+  "name": "Ticket Desk",
+  "grokShareUrl": "https://x.ai/bot/N9wmmZ-EYncLJDllPUyZz",
+  "botId": "N9wmmZ-EYncLJDllPUyZz",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/ticket-desk"
+  },
+  "description": null,
+  "official": {
+    "title": "Ticket Desk by Jonah",
+    "description": "Sorts a small team's support queue and drafts replies for a human to review and send. Never sends, refunds, or edits tickets on its own.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/ticket-desk"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

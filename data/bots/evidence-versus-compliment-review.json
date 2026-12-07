@@ -1,0 +1,37 @@
+{
+  "slug": "evidence-versus-compliment-review",
+  "name": "Evidence-Versus-Compliment Review",
+  "grokShareUrl": "https://x.ai/bot/Wd_IqxLEX1lLYFvXNqbAg",
+  "botId": "Wd_IqxLEX1lLYFvXNqbAg",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/evidence-versus-compliment-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Evidence-Versus-Compliment Review by dragon",
+    "description": "Sort pasted interview notes, comments, or waitlist records into compliments, behavior signals, payment or verbal promises, actual use, or insufficient...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/evidence-versus-compliment-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

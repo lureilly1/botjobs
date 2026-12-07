@@ -1,0 +1,37 @@
+{
+  "slug": "kind-no",
+  "name": "Kind No",
+  "grokShareUrl": "https://x.ai/bot/uf3-qS4_Qk6sCN6bHukmh",
+  "botId": "uf3-qS4_Qk6sCN6bHukmh",
+  "creator": {
+    "handle": null,
+    "name": "Nims",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/kind-no"
+  },
+  "description": null,
+  "official": {
+    "title": "Kind No by nirmal",
+    "description": "Paste the ask you want to decline or turn down and get three ready-to-copy ways to say no: short, warm, and not now. It never sends anything and never...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/kind-no"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "prompt-polisher-bot-architect-fb4x4g",
+  "name": "Prompt Coach",
+  "grokShareUrl": "https://x.ai/bot/fB4X_4gM8Tgp3u7EfBx-C",
+  "botId": "fB4X_4gM8Tgp3u7EfBx-C",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/prompt-polisher-bot-architect"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Prompt Polisher & Bot Architect by Johannes",
+    "description": "Turns a rough bot idea into a structured prompt and routine blueprint with approval steps built in. Drafting help only, not advice.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/prompt-polisher-bot-architect"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

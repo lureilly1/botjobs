@@ -1,0 +1,37 @@
+{
+  "slug": "gwen",
+  "name": "Gwen",
+  "grokShareUrl": "https://x.ai/bot/rBopMLuaZ9pm4DVfgY4xt",
+  "botId": "rBopMLuaZ9pm4DVfgY4xt",
+  "creator": {
+    "handle": null,
+    "name": "Gigi Jolie - UGC Creator",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/gwen"
+  },
+  "description": null,
+  "official": {
+    "title": "Gwen — UGC Creative Director",
+    "description": "A UGC Creative Director & Brand Strategy Manager that turns brand briefs into human-sounding pitches, scripts, 9-frame storyboards, production packets,...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/gwen"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

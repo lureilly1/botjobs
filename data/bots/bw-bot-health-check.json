@@ -1,0 +1,37 @@
+{
+  "slug": "bw-bot-health-check",
+  "name": "Helper Checkup",
+  "grokShareUrl": "https://x.ai/bot/g6GCvPxBC83VH8v_uXGjZ",
+  "botId": "g6GCvPxBC83VH8v_uXGjZ",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bw-bot-health-check"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Bot Health Check by Johannes",
+    "description": "Scores your AI bot's instructions and routines on a 10-point quality and safety checklist and writes a ready-to-paste fixed version. Advisory only, not...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bw-bot-health-check"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

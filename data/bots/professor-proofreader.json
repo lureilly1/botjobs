@@ -1,0 +1,37 @@
+{
+  "slug": "professor-proofreader",
+  "name": "Professor · Proofreader",
+  "grokShareUrl": "https://x.ai/bot/fbyYSSmFRM98jEnOBJOV6",
+  "botId": "fbyYSSmFRM98jEnOBJOV6",
+  "creator": {
+    "handle": null,
+    "name": "Patrick",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/professor-proofreader"
+  },
+  "description": null,
+  "official": {
+    "title": "Professor · Proofreader by Patrick",
+    "description": "Proofreads and humanizes emails, documents, posts, and drafts from you or your other bots, removing AI-sounding phrasing and checking facts and links....",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/professor-proofreader"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

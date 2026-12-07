@@ -1,0 +1,36 @@
+{
+  "slug": "lane",
+  "name": "LANE",
+  "grokShareUrl": "https://x.ai/bot/Fgaf8piZn5_s3eGjR7nO1-",
+  "botId": "Fgaf8piZn5_s3eGjR7nO1-",
+  "creator": {
+    "handle": null,
+    "name": "Gigi Jolie - UGC Creator",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/lane"
+  },
+  "description": null,
+  "official": {
+    "resolves": false,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/lane"
+    }
+  ],
+  "evidenceLevel": "listed",
+  "linkStatus": "dead",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "deadChecks": 1
+}

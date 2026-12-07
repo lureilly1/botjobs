@@ -1,0 +1,37 @@
+{
+  "slug": "issue-triage-review-assistant",
+  "name": "Issue Triage Review Assistant",
+  "grokShareUrl": "https://x.ai/bot/BozWasztDVkAOwJBRk8hY",
+  "botId": "BozWasztDVkAOwJBRk8hY",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/issue-triage-review-assistant"
+  },
+  "description": null,
+  "official": {
+    "title": "Issue Triage Review Assistant by dragon",
+    "description": "Review a small set of issue reports you paste from one repository, plus any labels and project policies you supply, and get a suggested human review...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/issue-triage-review-assistant"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

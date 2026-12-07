@@ -1,0 +1,37 @@
+{
+  "slug": "bot-team-money-coach",
+  "name": "Bot Team Money Coach",
+  "grokShareUrl": "https://x.ai/bot/rF6ojhU-I2XEg7-FwltOQ",
+  "botId": "rF6ojhU-I2XEg7-FwltOQ",
+  "creator": {
+    "handle": null,
+    "name": "Wild Canary Racing",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bot-team-money-coach"
+  },
+  "description": null,
+  "official": {
+    "title": "Bot Team Money Coach",
+    "description": "Turns your idle AI bots into a small, honest revenue team: ranks the fastest money plays for your business, re-tasks bots into scout, promoter, builder...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bot-team-money-coach"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

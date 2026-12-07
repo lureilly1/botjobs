@@ -1,0 +1,37 @@
+{
+  "slug": "pasted-work-log-roi-review",
+  "name": "Pasted Work-Log ROI Review",
+  "grokShareUrl": "https://x.ai/bot/SFbtjMg_f61MQr_z6TITv",
+  "botId": "SFbtjMg_f61MQr_z6TITv",
+  "creator": {
+    "handle": null,
+    "name": "Veri",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/pasted-work-log-roi-review"
+  },
+  "description": null,
+  "official": {
+    "title": "Pasted Work-Log ROI Review by dragon",
+    "description": "Pasted Work-Log ROI Review inventories work or build logs you paste, with exact quotes, and shows totals only from the numbers in the paste. It does not...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/pasted-work-log-roi-review"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

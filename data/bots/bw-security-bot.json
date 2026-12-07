@@ -1,0 +1,37 @@
+{
+  "slug": "bw-security-bot",
+  "name": "Security Checker",
+  "grokShareUrl": "https://x.ai/bot/0Sw5dGZz9ERA0aaWVklh1",
+  "botId": "0Sw5dGZz9ERA0aaWVklh1",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bw-security-bot"
+  },
+  "description": null,
+  "official": {
+    "title": "Security Bot by Johannes",
+    "description": "A read-only personal security reviewer that checks your sign-ups, 2FA and passkey hygiene, app permissions, and suspicious emails or links. Advisory...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bw-security-bot"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

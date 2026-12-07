@@ -1,0 +1,37 @@
+{
+  "slug": "weekly-money-report",
+  "name": "Money Summary",
+  "grokShareUrl": "https://x.ai/bot/-wLK18p_InUb47B8G5fzJ",
+  "botId": "-wLK18p_InUb47B8G5fzJ",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/weekly-money-report"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Weekly Money Report by Johannes",
+    "description": "Read-only weekly spending summary from a statement or budget sheet you upload, plus a 3-step plan toward your savings goal. Not advice.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/weekly-money-report"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

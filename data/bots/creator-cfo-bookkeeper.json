@@ -1,0 +1,37 @@
+{
+  "slug": "creator-cfo-bookkeeper",
+  "name": "Creator CFO & Bookkeeper",
+  "grokShareUrl": "https://x.ai/bot/l4KIP8oNcU7niDK2psosz",
+  "botId": "l4KIP8oNcU7niDK2psosz",
+  "creator": {
+    "handle": null,
+    "name": "Gigi Jolie - UGC Creator",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/creator-cfo-bookkeeper"
+  },
+  "description": null,
+  "official": {
+    "title": "Creator CFO & Bookkeeper",
+    "description": "A bookkeeper for creators and side hustlers. It logs every brand deal, payout, commission and expense, keeps contracted, earned, received and pending...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/creator-cfo-bookkeeper"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

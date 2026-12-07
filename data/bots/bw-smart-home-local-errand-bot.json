@@ -1,0 +1,37 @@
+{
+  "slug": "bw-smart-home-local-errand-bot",
+  "name": "Home & Errands Helper",
+  "grokShareUrl": "https://x.ai/bot/0FdrkF0Dzkbhsvly_JcWC",
+  "botId": "0FdrkF0Dzkbhsvly_JcWC",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/bw-smart-home-local-errand-bot"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Smart Home & Local Errand Bot by Johannes",
+    "description": "Plans nearby errands with your phone's Location and Reminders and reads smart-home status. It unlocks or disarms nothing without your per-action yes.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/bw-smart-home-local-errand-bot"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

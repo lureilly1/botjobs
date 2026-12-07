@@ -1,0 +1,37 @@
+{
+  "slug": "shelf",
+  "name": "Shelf",
+  "grokShareUrl": "https://x.ai/bot/HbgK5ztHyhY8Kcrc1e0H-",
+  "botId": "HbgK5ztHyhY8Kcrc1e0H-",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/shelf"
+  },
+  "description": null,
+  "official": {
+    "title": "Shelf by Jonah",
+    "description": "A household librarian that knows every physical book in your home: what it's about, which shelf it's on, and who's reading or borrowing it. Add books by...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/shelf"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

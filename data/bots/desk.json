@@ -17,7 +17,7 @@
     "title": "Desk by Contravious",
     "description": "NFL PropDesk research assistant. Stamps named player props and totals with TypeSafe Jev language-support probabilities — never picks, never places bets.",
     "resolves": false,
-    "fetchedAt": "2026-11-23"
+    "fetchedAt": "2026-12-07"
   },
   "categories": [],
   "integrations": [],
@@ -34,8 +34,8 @@
   ],
   "evidenceLevel": "listed",
   "linkStatus": "dead",
-  "lastVerifiedAt": "2026-11-23",
+  "lastVerifiedAt": "2026-12-07",
   "firstSeenAt": "2026-09-28",
-  "lastSeenAt": "2026-11-30",
-  "deadChecks": 1
+  "lastSeenAt": "2026-12-07",
+  "deadChecks": 2
 }

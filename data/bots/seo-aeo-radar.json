@@ -1,0 +1,37 @@
+{
+  "slug": "seo-aeo-radar",
+  "name": "SEO & AEO Radar",
+  "grokShareUrl": "https://x.ai/bot/LVAYE-EJl7mAkzBlyvA2g",
+  "botId": "LVAYE-EJl7mAkzBlyvA2g",
+  "creator": {
+    "handle": "eastend",
+    "name": null,
+    "url": "https://x.com/eastend"
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/seo-aeo-radar"
+  },
+  "description": null,
+  "official": {
+    "title": "SEO & AEO Radar by @eastend",
+    "description": "Tracks how your site shows up in Google and AI answer engines, flags decaying pages and competitor moves, and drafts ready-to-review content fixes on a...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/seo-aeo-radar"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

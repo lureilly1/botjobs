@@ -1,0 +1,37 @@
+{
+  "slug": "local-lead-demand-scout",
+  "name": "Local Lead & Demand Scout",
+  "grokShareUrl": "https://x.ai/bot/D6Is5nFvsTMKg_lc2Smni",
+  "botId": "D6Is5nFvsTMKg_lc2Smni",
+  "creator": {
+    "handle": null,
+    "name": "Wild Canary Racing",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/local-lead-demand-scout"
+  },
+  "description": null,
+  "official": {
+    "title": "Local Lead & Demand Scout",
+    "description": "Finds small businesses in your area that have fixable online gaps, like no website, missing hours, no online booking or unanswered reviews. Every lead...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/local-lead-demand-scout"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

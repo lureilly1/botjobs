@@ -1,0 +1,37 @@
+{
+  "slug": "chief-of-staff-2-ppl3wf",
+  "name": "Morning Briefer",
+  "grokShareUrl": "https://x.ai/bot/PP-l3WFDmD4EHgW2va_tH",
+  "botId": "PP-l3WFDmD4EHgW2va_tH",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/chief-of-staff-2"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Chief of Staff by Johannes",
+    "description": "A daily command desk: morning brief, top 3 priorities, calendar and inbox triage, and drafted follow-ups for your approval. Advisory only.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/chief-of-staff-2"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

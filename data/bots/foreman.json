@@ -1,0 +1,37 @@
+{
+  "slug": "foreman",
+  "name": "Foreman",
+  "grokShareUrl": "https://x.ai/bot/QqtV5CQa9HRXNC6NmoOjc",
+  "botId": "QqtV5CQa9HRXNC6NmoOjc",
+  "creator": {
+    "handle": null,
+    "name": "Jonah Anthony",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/foreman"
+  },
+  "description": null,
+  "official": {
+    "title": "Foreman by Jonah",
+    "description": "Helps an owner-builder run their own house build as GC, from lot to keys. Keeps every sub, date, dollar, permit and file straight on one dashboard,...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/foreman"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

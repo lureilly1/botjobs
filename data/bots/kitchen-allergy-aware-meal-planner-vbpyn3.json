@@ -1,0 +1,37 @@
+{
+  "slug": "kitchen-allergy-aware-meal-planner-vbpyn3",
+  "name": "Meal Planner: Allergy-Aware Meal Planner",
+  "grokShareUrl": "https://x.ai/bot/VBPYn307ZOM6dxTiEydfc",
+  "botId": "VBPYn307ZOM6dxTiEydfc",
+  "creator": {
+    "handle": null,
+    "name": "Bladeworks Bots",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/kitchen-allergy-aware-meal-planner"
+  },
+  "description": null,
+  "official": {
+    "title": "BW · Kitchen Bot by Johannes",
+    "description": "Suggests recipes from what you have, plans weekly meals and builds shopping lists around your allergies. Not medical or dietary advice.",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/kitchen-allergy-aware-meal-planner"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}

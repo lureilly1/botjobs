@@ -1,0 +1,37 @@
+{
+  "slug": "chief-of-staff-operations-director",
+  "name": "Chief of Staff & Operations Director",
+  "grokShareUrl": "https://x.ai/bot/GwlQrRvkRpkETa5ceF4Cg",
+  "botId": "GwlQrRvkRpkETa5ceF4Cg",
+  "creator": {
+    "handle": null,
+    "name": "Gigi Jolie - UGC Creator",
+    "url": null
+  },
+  "sourceUrl": null,
+  "discoveredVia": {
+    "name": "bot.store",
+    "url": "https://bot.store/bots/chief-of-staff-operations-director"
+  },
+  "description": null,
+  "official": {
+    "title": "Chief of Staff & Operations Director",
+    "description": "An AI Chief of Staff for creators and small businesses: coordinates your team of people or bots, keeps a master task tracker, follows up on unfinished...",
+    "resolves": true,
+    "fetchedAt": "2026-12-07"
+  },
+  "categories": [],
+  "integrations": [],
+  "tags": [],
+  "listings": [
+    {
+      "name": "bot.store",
+      "url": "https://bot.store/bots/chief-of-staff-operations-director"
+    }
+  ],
+  "evidenceLevel": "link-verified",
+  "linkStatus": "live",
+  "lastVerifiedAt": "2026-12-07",
+  "firstSeenAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07"
+}
